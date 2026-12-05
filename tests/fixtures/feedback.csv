@@ -1,0 +1,361 @@
+feedback_key,source_car_key,customer_key,rating,review_text,review_date,data_source
+SYN-FEEDBACK-000001,mahindra-xuv-3xo:ax5-petrol-mt,SYN-CUST-0071,3,"The car is acceptable overall, though the price is worth comparing.",2024-10-28,synthetic
+SYN-FEEDBACK-000002,kia-seltos:gtx-o-diesel-at,SYN-CUST-0013,4,The engine response is smooth and the features feel good for the price.,2024-05-30,synthetic
+SYN-FEEDBACK-000003,tata-sierra:adventure-plus-diesel-at,SYN-CUST-0027,3,Comfort is reasonable; fuel efficiency could be better.,2023-08-11,synthetic
+SYN-FEEDBACK-000004,mahindra-scorpio-n:z2-diesel-mt,SYN-CUST-0022,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2024-12-22,synthetic
+SYN-FEEDBACK-000005,toyota-glanza:s-cng-mt,SYN-CUST-0025,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-09-26,synthetic
+SYN-FEEDBACK-000006,tata-sierra:pure-plus-diesel-mt,SYN-CUST-0032,4,The engine response is smooth and the features feel good for the price.,2025-04-21,synthetic
+SYN-FEEDBACK-000007,maruti-swift:vxi-petrol-amt,SYN-CUST-0032,4,Comfort and reliability have both been positive in my experience.,2023-10-11,synthetic
+SYN-FEEDBACK-000008,toyota-rumion:e-petrol-mt,SYN-CUST-0011,3,The engine is adequate; mileage and comfort are about what I expected.,2025-08-07,synthetic
+SYN-FEEDBACK-000009,kia-syros:htk-plus-petrol-dct,SYN-CUST-0064,5,The engine response is smooth and the features feel good for the price.,2025-09-12,synthetic
+SYN-FEEDBACK-000010,hyundai-exter:hx3-cng-mt,SYN-CUST-0062,3,Comfort is reasonable; fuel efficiency could be better.,2025-10-23,synthetic
+SYN-FEEDBACK-000011,mahindra-xuv-3xo:ax7-petrol-at,SYN-CUST-0029,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-03-07,synthetic
+SYN-FEEDBACK-000012,mahindra-thar-roxx:mx5-p-at,SYN-CUST-0049,4,Comfort and reliability have both been positive in my experience.,2024-08-14,synthetic
+SYN-FEEDBACK-000013,mahindra-bolero:b6-opt-diesel-mt,SYN-CUST-0011,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-09-25,synthetic
+SYN-FEEDBACK-000014,maruti-fronx:alpha-turbo-mt,SYN-CUST-0066,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-03-15,synthetic
+SYN-FEEDBACK-000015,tata-nexon-ev:creative-plus-mr,SYN-CUST-0064,5,Comfort and reliability have both been positive in my experience.,2025-03-12,synthetic
+SYN-FEEDBACK-000016,tata-sierra:accomplished-plus-turbo-at,SYN-CUST-0034,4,Comfort and reliability have both been positive in my experience.,2025-05-08,synthetic
+SYN-FEEDBACK-000017,skoda-slavia:signature-at,SYN-CUST-0070,4,Comfort and reliability have both been positive in my experience.,2025-09-17,synthetic
+SYN-FEEDBACK-000018,mahindra-thar:lxt-p-4wd-at,SYN-CUST-0005,4,Comfort and reliability have both been positive in my experience.,2023-05-12,synthetic
+SYN-FEEDBACK-000019,kia-seltos:x-line-o-diesel-at,SYN-CUST-0036,3,"The car is acceptable overall, though the price is worth comparing.",2024-05-10,synthetic
+SYN-FEEDBACK-000020,maruti-victoris:vxi-petrol-at,SYN-CUST-0039,2,The ride is uncomfortable and performance feels inconsistent.,2023-01-25,synthetic
+SYN-FEEDBACK-000021,tata-aeris:pure-plus-petrol-amt,SYN-CUST-0066,1,"Reliability has been a concern, and the engine needs attention.",2023-01-16,synthetic
+SYN-FEEDBACK-000022,mahindra-thar:lxt-p-4wd-at,SYN-CUST-0030,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-02-16,synthetic
+SYN-FEEDBACK-000023,hyundai-verna:hx6-plus-cvt,SYN-CUST-0025,3,Comfort is reasonable; fuel efficiency could be better.,2024-09-28,synthetic
+SYN-FEEDBACK-000024,kia-carens-clavis:gtx-turbo-dct,SYN-CUST-0048,4,The engine response is smooth and the features feel good for the price.,2025-12-01,synthetic
+SYN-FEEDBACK-000025,hyundai-grand-i10-nios:sportz-petrol-amt,SYN-CUST-0046,2,Maintenance feels expensive for the price of this car.,2023-01-16,synthetic
+SYN-FEEDBACK-000026,tata-altroz:creative-s-petrol-dca,SYN-CUST-0069,5,Comfort and reliability have both been positive in my experience.,2025-02-25,synthetic
+SYN-FEEDBACK-000027,citroen-basaltx:turbo-max-at,SYN-CUST-0018,4,Comfort and reliability have both been positive in my experience.,2023-03-30,synthetic
+SYN-FEEDBACK-000028,byd-sealion-7:premium,SYN-CUST-0027,3,The engine is adequate; mileage and comfort are about what I expected.,2025-02-13,synthetic
+SYN-FEEDBACK-000029,maruti-swift:vxi-petrol-mt,SYN-CUST-0043,5,Comfort and reliability have both been positive in my experience.,2025-07-04,synthetic
+SYN-FEEDBACK-000030,mg-hector-tomahawk-phev:essence,SYN-CUST-0005,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2025-12-06,synthetic
+SYN-FEEDBACK-000031,kia-seltos:htx-a-petrol-ivt,SYN-CUST-0027,4,Comfort and reliability have both been positive in my experience.,2025-01-10,synthetic
+SYN-FEEDBACK-000032,maruti-grand-vitara:alpha-petrol-at,SYN-CUST-0067,4,The engine response is smooth and the features feel good for the price.,2023-04-12,synthetic
+SYN-FEEDBACK-000033,hyundai-venue:hx2-petrol-mt,SYN-CUST-0021,3,"The car is acceptable overall, though the price is worth comparing.",2025-03-13,synthetic
+SYN-FEEDBACK-000034,maruti-swift:vxi-cng-mt,SYN-CUST-0027,4,The engine response is smooth and the features feel good for the price.,2023-05-13,synthetic
+SYN-FEEDBACK-000035,hyundai-i20:sportz-opt-petrol-mt,SYN-CUST-0078,5,The engine response is smooth and the features feel good for the price.,2025-07-06,synthetic
+SYN-FEEDBACK-000036,maruti-dzire:vxi-petrol-amt,SYN-CUST-0026,3,"The car is acceptable overall, though the price is worth comparing.",2025-06-09,synthetic
+SYN-FEEDBACK-000037,tata-nexon:creative-plus-petrol-dca,SYN-CUST-0032,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2025-02-20,synthetic
+SYN-FEEDBACK-000038,tata-curvv:accomplished-diesel-mt,SYN-CUST-0012,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-03-24,synthetic
+SYN-FEEDBACK-000039,hyundai-creta:ex-o-diesel-mt,SYN-CUST-0079,3,Comfort is reasonable; fuel efficiency could be better.,2024-08-13,synthetic
+SYN-FEEDBACK-000040,mahindra-scorpio-n:z8t-diesel-at,SYN-CUST-0050,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2025-04-15,synthetic
+SYN-FEEDBACK-000041,tata-tiago:creative-plus-petrol-mt,SYN-CUST-0021,3,"Performance is fine, but maintenance costs are not clear yet.",2023-03-08,synthetic
+SYN-FEEDBACK-000042,volkswagen-virtus:topline-mt,SYN-CUST-0053,3,"Performance is fine, but maintenance costs are not clear yet.",2024-02-16,synthetic
+SYN-FEEDBACK-000043,skoda-kushaq:classic-plus-at,SYN-CUST-0042,3,Comfort is reasonable; fuel efficiency could be better.,2025-09-25,synthetic
+SYN-FEEDBACK-000044,kia-syros:htk-ex-petrol-mt,SYN-CUST-0060,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2025-09-02,synthetic
+SYN-FEEDBACK-000045,tata-curvv:accomplished-gdi-dca,SYN-CUST-0025,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2025-02-28,synthetic
+SYN-FEEDBACK-000046,citroen-c3x:feel-mt,SYN-CUST-0060,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-09-11,synthetic
+SYN-FEEDBACK-000047,volkswagen-tiguan-r-line:r-line-dsg,SYN-CUST-0057,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-04-23,synthetic
+SYN-FEEDBACK-000048,mahindra-xuv-7xo:ax7t-petrol-at,SYN-CUST-0003,3,"The car is acceptable overall, though the price is worth comparing.",2023-11-27,synthetic
+SYN-FEEDBACK-000049,mahindra-xev-9e:pack-two-59,SYN-CUST-0010,4,Comfort and reliability have both been positive in my experience.,2025-02-06,synthetic
+SYN-FEEDBACK-000050,kia-sonet:htk-o-petrol-mt,SYN-CUST-0005,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-12-07,synthetic
+SYN-FEEDBACK-000051,renault-kiger:authentic-energy-mt,SYN-CUST-0014,3,"Performance is fine, but maintenance costs are not clear yet.",2025-10-21,synthetic
+SYN-FEEDBACK-000052,tata-nexon:creative-plus-petrol-mt,SYN-CUST-0049,4,The engine response is smooth and the features feel good for the price.,2023-01-02,synthetic
+SYN-FEEDBACK-000053,tata-sierra:pure-diesel-at,SYN-CUST-0003,2,Engine noise is high and fuel efficiency is disappointing.,2024-01-03,synthetic
+SYN-FEEDBACK-000054,citroen-ec3x:shine,SYN-CUST-0009,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2024-01-22,synthetic
+SYN-FEEDBACK-000055,kia-syros:htk-plus-o-petrol-mt,SYN-CUST-0066,3,"Performance is fine, but maintenance costs are not clear yet.",2023-03-14,synthetic
+SYN-FEEDBACK-000056,hyundai-exter:hx6-petrol-mt,SYN-CUST-0027,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-01-20,synthetic
+SYN-FEEDBACK-000057,toyota-glanza:v-petrol-amt,SYN-CUST-0042,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2023-07-12,synthetic
+SYN-FEEDBACK-000058,tata-aeris:smart-cng-mt,SYN-CUST-0028,3,"The car is acceptable overall, though the price is worth comparing.",2023-01-13,synthetic
+SYN-FEEDBACK-000059,volkswagen-virtus:highline-plus-at,SYN-CUST-0080,3,The engine is adequate; mileage and comfort are about what I expected.,2024-06-21,synthetic
+SYN-FEEDBACK-000060,volkswagen-virtus:topline-at,SYN-CUST-0077,2,Engine noise is high and fuel efficiency is disappointing.,2025-03-10,synthetic
+SYN-FEEDBACK-000061,maruti-swift:vxi-cng-mt,SYN-CUST-0013,3,Comfort is reasonable; fuel efficiency could be better.,2023-11-09,synthetic
+SYN-FEEDBACK-000062,toyota-urban-cruiser-hyryder:g-o-neodrive-at,SYN-CUST-0062,4,Comfort and reliability have both been positive in my experience.,2024-09-28,synthetic
+SYN-FEEDBACK-000063,citroen-aircrossx:turbo-max-7-mt,SYN-CUST-0066,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2025-05-13,synthetic
+SYN-FEEDBACK-000064,mahindra-thar-roxx:mx5-p-mt,SYN-CUST-0031,5,The engine response is smooth and the features feel good for the price.,2023-08-10,synthetic
+SYN-FEEDBACK-000065,skoda-kushaq:prestige-at,SYN-CUST-0038,4,The engine response is smooth and the features feel good for the price.,2024-12-16,synthetic
+SYN-FEEDBACK-000066,tata-sierra:adventure-diesel-mt,SYN-CUST-0077,5,Comfort and reliability have both been positive in my experience.,2023-03-08,synthetic
+SYN-FEEDBACK-000067,toyota-urban-cruiser-hyryder:s-hybrid,SYN-CUST-0054,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2023-03-17,synthetic
+SYN-FEEDBACK-000068,mahindra-thar:zxt-p-4wd-at,SYN-CUST-0032,3,The engine is adequate; mileage and comfort are about what I expected.,2024-10-11,synthetic
+SYN-FEEDBACK-000069,mahindra-scorpio-n:z8t-petrol-at,SYN-CUST-0049,3,"The car is acceptable overall, though the price is worth comparing.",2024-03-20,synthetic
+SYN-FEEDBACK-000070,tata-nexon:pure-plus-petrol-amt,SYN-CUST-0063,3,"The car is acceptable overall, though the price is worth comparing.",2023-05-28,synthetic
+SYN-FEEDBACK-000071,renault-kiger:techno-turbo-mt,SYN-CUST-0027,3,The engine is adequate; mileage and comfort are about what I expected.,2023-10-31,synthetic
+SYN-FEEDBACK-000072,kia-syros-ev:htk-plus-er,SYN-CUST-0065,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-02-08,synthetic
+SYN-FEEDBACK-000073,tata-harrier:adventure-x-petrol-mt,SYN-CUST-0055,4,The engine response is smooth and the features feel good for the price.,2024-01-08,synthetic
+SYN-FEEDBACK-000074,hyundai-grand-i10-nios:magna-petrol-amt,SYN-CUST-0026,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2025-05-31,synthetic
+SYN-FEEDBACK-000075,skoda-kushaq:monte-carlo-at,SYN-CUST-0049,1,"Reliability has been a concern, and the engine needs attention.",2024-12-13,synthetic
+SYN-FEEDBACK-000076,tata-nexon:smart-plus-diesel-mt,SYN-CUST-0020,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2025-04-25,synthetic
+SYN-FEEDBACK-000077,tata-sierra:accomplished-diesel-at,SYN-CUST-0039,4,The engine response is smooth and the features feel good for the price.,2023-06-25,synthetic
+SYN-FEEDBACK-000078,mahindra-bolero-neo:n11-diesel-mt,SYN-CUST-0037,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-08-15,synthetic
+SYN-FEEDBACK-000079,skoda-kylaq:signature-plus-mt,SYN-CUST-0020,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2025-07-07,synthetic
+SYN-FEEDBACK-000080,citroen-c3x:turbo-shine-at,SYN-CUST-0052,3,Comfort is reasonable; fuel efficiency could be better.,2024-12-16,synthetic
+SYN-FEEDBACK-000081,tata-sierra:adventure-plus-petrol-mt,SYN-CUST-0076,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-08-21,synthetic
+SYN-FEEDBACK-000082,nissan-tekton:tekna-t160-mt,SYN-CUST-0073,1,Maintenance feels expensive for the price of this car.,2023-08-13,synthetic
+SYN-FEEDBACK-000083,tata-punch-ev:smart-plus-sr,SYN-CUST-0063,2,Engine noise is high and fuel efficiency is disappointing.,2024-11-17,synthetic
+SYN-FEEDBACK-000084,tata-sierra-ev:empowered-63,SYN-CUST-0062,1,The ride is uncomfortable and performance feels inconsistent.,2024-04-08,synthetic
+SYN-FEEDBACK-000085,nissan-magnite:tekna-plus-mt,SYN-CUST-0078,3,"The car is acceptable overall, though the price is worth comparing.",2023-10-09,synthetic
+SYN-FEEDBACK-000086,mahindra-bolero:b6-diesel-mt,SYN-CUST-0015,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-11-01,synthetic
+SYN-FEEDBACK-000087,tata-tiago-ev:pure-plus-mr,SYN-CUST-0025,3,"The car is acceptable overall, though the price is worth comparing.",2023-06-17,synthetic
+SYN-FEEDBACK-000088,tata-punch:pure-plus-s-petrol-amt,SYN-CUST-0069,5,Comfort and reliability have both been positive in my experience.,2024-08-17,synthetic
+SYN-FEEDBACK-000089,tata-altroz:pure-s-petrol-mt,SYN-CUST-0074,3,"The car is acceptable overall, though the price is worth comparing.",2023-06-04,synthetic
+SYN-FEEDBACK-000090,mahindra-xuv-3xo:ax7-diesel-amt,SYN-CUST-0040,3,"The car is acceptable overall, though the price is worth comparing.",2025-02-23,synthetic
+SYN-FEEDBACK-000091,maruti-brezza:lxi-petrol-mt,SYN-CUST-0054,5,Comfort and reliability have both been positive in my experience.,2023-05-25,synthetic
+SYN-FEEDBACK-000092,tata-punch:adventure-cng-mt,SYN-CUST-0018,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-12-06,synthetic
+SYN-FEEDBACK-000093,kia-seltos:htk-o-petrol-ivt,SYN-CUST-0073,4,The engine response is smooth and the features feel good for the price.,2023-08-15,synthetic
+SYN-FEEDBACK-000094,kia-carens-clavis:hte-diesel-mt,SYN-CUST-0025,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-12-26,synthetic
+SYN-FEEDBACK-000095,tata-nexon:pure-plus-petrol-mt,SYN-CUST-0022,3,"Performance is fine, but maintenance costs are not clear yet.",2023-07-28,synthetic
+SYN-FEEDBACK-000096,mg-hector:style-mt,SYN-CUST-0044,4,The engine response is smooth and the features feel good for the price.,2024-06-03,synthetic
+SYN-FEEDBACK-000097,tata-safari:adventure-x-plus-diesel-mt,SYN-CUST-0008,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2023-07-01,synthetic
+SYN-FEEDBACK-000098,renault-kwid:evolution-mt,SYN-CUST-0001,5,Comfort and reliability have both been positive in my experience.,2025-10-26,synthetic
+SYN-FEEDBACK-000099,maruti-baleno:delta-petrol-amt,SYN-CUST-0055,5,Comfort and reliability have both been positive in my experience.,2024-10-20,synthetic
+SYN-FEEDBACK-000100,hyundai-verna:hx10-turbo-dct,SYN-CUST-0052,2,Engine noise is high and fuel efficiency is disappointing.,2024-04-12,synthetic
+SYN-FEEDBACK-000101,hyundai-creta-electric:executive-tech-42,SYN-CUST-0059,2,Maintenance feels expensive for the price of this car.,2023-07-01,synthetic
+SYN-FEEDBACK-000102,nissan-magnite:acenta-mt,SYN-CUST-0032,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2025-10-09,synthetic
+SYN-FEEDBACK-000103,tata-safari:pure-x-petrol-mt,SYN-CUST-0042,4,Comfort and reliability have both been positive in my experience.,2024-01-01,synthetic
+SYN-FEEDBACK-000104,renault-triber:emotion-mt,SYN-CUST-0057,1,"Reliability has been a concern, and the engine needs attention.",2024-09-22,synthetic
+SYN-FEEDBACK-000105,tata-tigor-ev:xz-plus-ev,SYN-CUST-0055,3,The engine is adequate; mileage and comfort are about what I expected.,2023-06-12,synthetic
+SYN-FEEDBACK-000106,tata-sierra-ev:adventure-75,SYN-CUST-0019,4,The engine response is smooth and the features feel good for the price.,2024-01-23,synthetic
+SYN-FEEDBACK-000107,maruti-celerio:lxi-petrol-mt,SYN-CUST-0071,3,"The car is acceptable overall, though the price is worth comparing.",2024-08-27,synthetic
+SYN-FEEDBACK-000108,tata-nexon:creative-cng-mt,SYN-CUST-0070,1,Maintenance feels expensive for the price of this car.,2025-07-22,synthetic
+SYN-FEEDBACK-000109,kia-carens-clavis:x-line-turbo-dct,SYN-CUST-0056,4,The engine response is smooth and the features feel good for the price.,2023-06-04,synthetic
+SYN-FEEDBACK-000110,hyundai-exter:hx10-petrol-amt,SYN-CUST-0033,2,Engine noise is high and fuel efficiency is disappointing.,2024-06-08,synthetic
+SYN-FEEDBACK-000111,toyota-urban-cruiser-ebella:e3-electric,SYN-CUST-0043,1,Engine noise is high and fuel efficiency is disappointing.,2025-08-03,synthetic
+SYN-FEEDBACK-000112,hyundai-verna:hx10-turbo-dct,SYN-CUST-0072,5,The engine response is smooth and the features feel good for the price.,2025-01-21,synthetic
+SYN-FEEDBACK-000113,mahindra-thar:axt-d15-mt,SYN-CUST-0015,4,Comfort and reliability have both been positive in my experience.,2024-07-03,synthetic
+SYN-FEEDBACK-000114,kia-seltos:x-line-petrol-ivt,SYN-CUST-0048,3,"Performance is fine, but maintenance costs are not clear yet.",2023-08-19,synthetic
+SYN-FEEDBACK-000115,tata-sierra:adventure-plus-legend-turbo-at,SYN-CUST-0008,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-01-10,synthetic
+SYN-FEEDBACK-000116,tata-punch:pure-petrol-mt,SYN-CUST-0017,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2024-12-26,synthetic
+SYN-FEEDBACK-000117,tata-tiago:creative-plus-petrol-amt,SYN-CUST-0019,5,The engine response is smooth and the features feel good for the price.,2025-06-11,synthetic
+SYN-FEEDBACK-000118,maruti-celerio:vxi-cng-mt,SYN-CUST-0037,3,The engine is adequate; mileage and comfort are about what I expected.,2023-10-20,synthetic
+SYN-FEEDBACK-000119,hyundai-exter:hx3-petrol-mt,SYN-CUST-0074,5,The engine response is smooth and the features feel good for the price.,2023-08-09,synthetic
+SYN-FEEDBACK-000120,maruti-brezza:zxi-petrol-mt,SYN-CUST-0043,4,The engine response is smooth and the features feel good for the price.,2025-01-02,synthetic
+SYN-FEEDBACK-000121,mahindra-thar:lxt-p-rwd-at,SYN-CUST-0023,3,Comfort is reasonable; fuel efficiency could be better.,2023-04-30,synthetic
+SYN-FEEDBACK-000122,mahindra-xev-9s:pack-two-above-captain-79,SYN-CUST-0071,2,The ride is uncomfortable and performance feels inconsistent.,2023-11-01,synthetic
+SYN-FEEDBACK-000123,tata-altroz:accomplished-s-cng-amt,SYN-CUST-0051,3,The engine is adequate; mileage and comfort are about what I expected.,2024-11-25,synthetic
+SYN-FEEDBACK-000124,maruti-jimny:zeta-petrol-mt,SYN-CUST-0025,3,The engine is adequate; mileage and comfort are about what I expected.,2024-07-23,synthetic
+SYN-FEEDBACK-000125,toyota-urban-cruiser-hyryder:s-cng-mt,SYN-CUST-0039,5,The engine response is smooth and the features feel good for the price.,2023-04-28,synthetic
+SYN-FEEDBACK-000126,toyota-innova-crysta:vx-diesel-mt,SYN-CUST-0019,4,The engine response is smooth and the features feel good for the price.,2025-07-10,synthetic
+SYN-FEEDBACK-000127,kia-seltos:x-line-o-turbo-dct,SYN-CUST-0074,3,"The car is acceptable overall, though the price is worth comparing.",2023-01-12,synthetic
+SYN-FEEDBACK-000128,tata-sierra:adventure-plus-legend-petrol-mt,SYN-CUST-0022,1,Engine noise is high and fuel efficiency is disappointing.,2025-04-22,synthetic
+SYN-FEEDBACK-000129,hyundai-creta-electric:executive-42,SYN-CUST-0007,1,The ride is uncomfortable and performance feels inconsistent.,2023-12-31,synthetic
+SYN-FEEDBACK-000130,tata-punch:adventure-s-cng-amt,SYN-CUST-0005,1,Maintenance feels expensive for the price of this car.,2025-02-08,synthetic
+SYN-FEEDBACK-000131,tata-tiago:creative-cng-amt,SYN-CUST-0049,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-12-21,synthetic
+SYN-FEEDBACK-000132,tata-sierra:accomplished-plus-diesel-mt,SYN-CUST-0002,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2025-05-12,synthetic
+SYN-FEEDBACK-000133,skoda-slavia:prestige-mt,SYN-CUST-0003,5,Comfort and reliability have both been positive in my experience.,2025-09-08,synthetic
+SYN-FEEDBACK-000134,mg-astor:select-mt,SYN-CUST-0062,3,"Performance is fine, but maintenance costs are not clear yet.",2023-12-13,synthetic
+SYN-FEEDBACK-000135,toyota-urban-cruiser-taisor:g-turbo-at,SYN-CUST-0069,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-05-23,synthetic
+SYN-FEEDBACK-000136,citroen-basaltx:you-comfort-mt,SYN-CUST-0068,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2025-11-26,synthetic
+SYN-FEEDBACK-000137,maruti-fronx:alpha-turbo-mt,SYN-CUST-0016,3,The engine is adequate; mileage and comfort are about what I expected.,2025-11-23,synthetic
+SYN-FEEDBACK-000138,kia-seltos:htk-o-turbo-imt,SYN-CUST-0072,3,"Performance is fine, but maintenance costs are not clear yet.",2023-12-01,synthetic
+SYN-FEEDBACK-000139,toyota-urban-cruiser-taisor:s-plus-petrol-mt,SYN-CUST-0021,4,Comfort and reliability have both been positive in my experience.,2024-02-21,synthetic
+SYN-FEEDBACK-000140,nissan-gravite:tekna-mt,SYN-CUST-0039,5,The engine response is smooth and the features feel good for the price.,2023-08-17,synthetic
+SYN-FEEDBACK-000141,tata-punch:smart-petrol-mt,SYN-CUST-0039,1,The ride is uncomfortable and performance feels inconsistent.,2023-01-08,synthetic
+SYN-FEEDBACK-000142,maruti-swift:lxi-petrol-mt,SYN-CUST-0041,5,The engine response is smooth and the features feel good for the price.,2025-08-23,synthetic
+SYN-FEEDBACK-000143,mg-comet-ev:executive,SYN-CUST-0005,3,"The car is acceptable overall, though the price is worth comparing.",2023-03-08,synthetic
+SYN-FEEDBACK-000144,mahindra-xev-9s:pack-three-79,SYN-CUST-0078,3,"Performance is fine, but maintenance costs are not clear yet.",2024-02-05,synthetic
+SYN-FEEDBACK-000145,mahindra-xuv-7xo:ax7-diesel-at,SYN-CUST-0071,5,Comfort and reliability have both been positive in my experience.,2025-04-03,synthetic
+SYN-FEEDBACK-000146,tata-sierra:accomplished-diesel-at,SYN-CUST-0059,3,"Performance is fine, but maintenance costs are not clear yet.",2023-11-13,synthetic
+SYN-FEEDBACK-000147,tata-punch:pure-cng-mt,SYN-CUST-0027,1,The ride is uncomfortable and performance feels inconsistent.,2023-10-18,synthetic
+SYN-FEEDBACK-000148,kia-seltos:x-line-a-turbo-dct,SYN-CUST-0021,3,"The car is acceptable overall, though the price is worth comparing.",2025-09-20,synthetic
+SYN-FEEDBACK-000149,hyundai-aura:s-petrol-amt,SYN-CUST-0004,1,Engine noise is high and fuel efficiency is disappointing.,2025-04-13,synthetic
+SYN-FEEDBACK-000150,mahindra-xuv-3xo-ev:ax5-ev,SYN-CUST-0071,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2023-08-22,synthetic
+SYN-FEEDBACK-000151,hyundai-venue:hx2-diesel-mt,SYN-CUST-0043,3,"The car is acceptable overall, though the price is worth comparing.",2024-12-30,synthetic
+SYN-FEEDBACK-000152,mahindra-thar:zxt-p-rwd-at,SYN-CUST-0029,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2023-07-13,synthetic
+SYN-FEEDBACK-000153,toyota-urban-cruiser-taisor:s-petrol-amt,SYN-CUST-0063,4,Comfort and reliability have both been positive in my experience.,2024-08-19,synthetic
+SYN-FEEDBACK-000154,mahindra-xuv-7xo:ax7l-petrol-at,SYN-CUST-0007,4,Comfort and reliability have both been positive in my experience.,2023-07-29,synthetic
+SYN-FEEDBACK-000155,tata-tiago:pure-petrol-amt,SYN-CUST-0077,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2025-11-18,synthetic
+SYN-FEEDBACK-000156,toyota-rumion:g-petrol-mt,SYN-CUST-0020,4,The engine response is smooth and the features feel good for the price.,2025-09-23,synthetic
+SYN-FEEDBACK-000157,tata-sierra:adventure-plus-turbo-at,SYN-CUST-0048,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-06-02,synthetic
+SYN-FEEDBACK-000158,tata-curvv:creative-diesel-mt,SYN-CUST-0060,5,Comfort and reliability have both been positive in my experience.,2024-11-26,synthetic
+SYN-FEEDBACK-000159,tata-punch:pure-plus-cng-mt,SYN-CUST-0012,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-03-10,synthetic
+SYN-FEEDBACK-000160,hyundai-i20-n-line:n6-turbo-mt,SYN-CUST-0031,3,"The car is acceptable overall, though the price is worth comparing.",2023-06-03,synthetic
+SYN-FEEDBACK-000161,renault-duster:techno-tce160-dct,SYN-CUST-0064,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-07-18,synthetic
+SYN-FEEDBACK-000162,maruti-ertiga:lxi-petrol-mt,SYN-CUST-0064,1,"Reliability has been a concern, and the engine needs attention.",2023-09-16,synthetic
+SYN-FEEDBACK-000163,citroen-ec3x:live-o,SYN-CUST-0055,5,The engine response is smooth and the features feel good for the price.,2023-01-23,synthetic
+SYN-FEEDBACK-000164,maruti-jimny:zeta-petrol-mt,SYN-CUST-0058,3,"The car is acceptable overall, though the price is worth comparing.",2023-03-20,synthetic
+SYN-FEEDBACK-000165,kia-syros-ev:x-line-er,SYN-CUST-0046,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-09-17,synthetic
+SYN-FEEDBACK-000166,maruti-brezza:vxi-petrol-at,SYN-CUST-0044,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2024-12-04,synthetic
+SYN-FEEDBACK-000167,mahindra-be-6:pack-three-select-59,SYN-CUST-0028,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-07-09,synthetic
+SYN-FEEDBACK-000168,kia-ev9:gt-line-awd-99,SYN-CUST-0005,2,"Reliability has been a concern, and the engine needs attention.",2025-09-27,synthetic
+SYN-FEEDBACK-000169,renault-duster:techno-tce160-dct,SYN-CUST-0039,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2025-06-11,synthetic
+SYN-FEEDBACK-000170,jeep-meridian:longitude-plus-at,SYN-CUST-0046,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2023-12-13,synthetic
+SYN-FEEDBACK-000171,tata-punch:adventure-cng-mt,SYN-CUST-0066,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-06-17,synthetic
+SYN-FEEDBACK-000172,toyota-urban-cruiser-taisor:s-plus-petrol-amt,SYN-CUST-0033,1,"Reliability has been a concern, and the engine needs attention.",2023-01-05,synthetic
+SYN-FEEDBACK-000173,tata-tiago:creative-plus-petrol-amt,SYN-CUST-0024,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2024-12-14,synthetic
+SYN-FEEDBACK-000174,tata-nexon:smart-petrol-mt,SYN-CUST-0018,3,Comfort is reasonable; fuel efficiency could be better.,2025-05-06,synthetic
+SYN-FEEDBACK-000175,jeep-meridian:limited-o-mt,SYN-CUST-0025,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2024-01-04,synthetic
+SYN-FEEDBACK-000176,toyota-urban-cruiser-hyryder:v-neodrive-mt,SYN-CUST-0005,4,The engine response is smooth and the features feel good for the price.,2024-10-29,synthetic
+SYN-FEEDBACK-000177,tata-safari:adventure-x-plus-diesel-at,SYN-CUST-0054,2,"Reliability has been a concern, and the engine needs attention.",2024-06-04,synthetic
+SYN-FEEDBACK-000178,toyota-rumion:s-cng-mt,SYN-CUST-0050,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2025-02-17,synthetic
+SYN-FEEDBACK-000179,honda-amaze:v-petrol-cvt,SYN-CUST-0045,3,"The car is acceptable overall, though the price is worth comparing.",2023-09-05,synthetic
+SYN-FEEDBACK-000180,renault-kiger:techno-turbo-mt,SYN-CUST-0077,3,Comfort is reasonable; fuel efficiency could be better.,2024-10-14,synthetic
+SYN-FEEDBACK-000181,tata-safari:accomplished-x-plus-diesel-at,SYN-CUST-0055,4,The engine response is smooth and the features feel good for the price.,2025-08-03,synthetic
+SYN-FEEDBACK-000182,maruti-ertiga:zxi-cng-mt,SYN-CUST-0015,5,The engine response is smooth and the features feel good for the price.,2024-06-25,synthetic
+SYN-FEEDBACK-000183,tata-punch:accomplished-petrol-mt,SYN-CUST-0065,4,The engine response is smooth and the features feel good for the price.,2023-07-23,synthetic
+SYN-FEEDBACK-000184,toyota-fortuner:gr-s-at,SYN-CUST-0005,5,The engine response is smooth and the features feel good for the price.,2023-09-13,synthetic
+SYN-FEEDBACK-000185,toyota-fortuner:4x4-diesel-mt,SYN-CUST-0007,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-01-03,synthetic
+SYN-FEEDBACK-000186,maruti-grand-vitara:zeta-plus-hybrid,SYN-CUST-0044,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-03-08,synthetic
+SYN-FEEDBACK-000187,volkswagen-taigun:gt-line-mt,SYN-CUST-0015,5,Comfort and reliability have both been positive in my experience.,2023-04-10,synthetic
+SYN-FEEDBACK-000188,mahindra-xuv-7xo:ax7t-6s-diesel-at,SYN-CUST-0041,1,Maintenance feels expensive for the price of this car.,2025-03-08,synthetic
+SYN-FEEDBACK-000189,nissan-tekton:tekna-t280-dct,SYN-CUST-0037,5,Comfort and reliability have both been positive in my experience.,2024-09-07,synthetic
+SYN-FEEDBACK-000190,mg-comet-ev:exclusive-fc,SYN-CUST-0063,5,Comfort and reliability have both been positive in my experience.,2024-05-31,synthetic
+SYN-FEEDBACK-000191,hyundai-grand-i10-nios:corporate-petrol-amt,SYN-CUST-0071,4,Comfort and reliability have both been positive in my experience.,2023-01-22,synthetic
+SYN-FEEDBACK-000192,hyundai-alcazar:executive-petrol-mt,SYN-CUST-0076,3,"The car is acceptable overall, though the price is worth comparing.",2024-12-24,synthetic
+SYN-FEEDBACK-000193,mahindra-xuv-7xo:ax7-diesel-mt,SYN-CUST-0014,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2025-01-03,synthetic
+SYN-FEEDBACK-000194,nissan-tekton:tekna-plus-t280-dct,SYN-CUST-0058,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2024-01-07,synthetic
+SYN-FEEDBACK-000195,maruti-victoris:zxi-plus-o-petrol-mt,SYN-CUST-0061,4,The engine response is smooth and the features feel good for the price.,2024-08-24,synthetic
+SYN-FEEDBACK-000196,renault-triber:authentic-mt,SYN-CUST-0033,5,Comfort and reliability have both been positive in my experience.,2025-03-18,synthetic
+SYN-FEEDBACK-000197,tata-nexon:fearless-plus-petrol-mt,SYN-CUST-0056,3,Comfort is reasonable; fuel efficiency could be better.,2023-08-30,synthetic
+SYN-FEEDBACK-000198,tata-altroz:creative-s-petrol-dca,SYN-CUST-0003,4,Comfort and reliability have both been positive in my experience.,2025-09-26,synthetic
+SYN-FEEDBACK-000199,toyota-rumion:g-petrol-at,SYN-CUST-0025,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-04-26,synthetic
+SYN-FEEDBACK-000200,maruti-s-presso:vxi-plus-petrol-mt,SYN-CUST-0057,2,"Reliability has been a concern, and the engine needs attention.",2023-05-06,synthetic
+SYN-FEEDBACK-000201,tata-tigor-ev:xz-plus-lux-ev,SYN-CUST-0001,4,The engine response is smooth and the features feel good for the price.,2024-02-06,synthetic
+SYN-FEEDBACK-000202,jeep-wrangler:rubicon-petrol-at,SYN-CUST-0065,2,The ride is uncomfortable and performance feels inconsistent.,2025-09-15,synthetic
+SYN-FEEDBACK-000203,kia-sorento:htk-a-6s-diesel-at,SYN-CUST-0016,4,The engine response is smooth and the features feel good for the price.,2024-06-18,synthetic
+SYN-FEEDBACK-000204,renault-triber:emotion-mt,SYN-CUST-0019,5,The engine response is smooth and the features feel good for the price.,2024-07-02,synthetic
+SYN-FEEDBACK-000205,mahindra-xuv-3xo-ev:ax5-ev,SYN-CUST-0032,1,Engine noise is high and fuel efficiency is disappointing.,2023-04-21,synthetic
+SYN-FEEDBACK-000206,jeep-compass:limited-o-mt,SYN-CUST-0011,3,"The car is acceptable overall, though the price is worth comparing.",2024-12-11,synthetic
+SYN-FEEDBACK-000207,tata-aeris:creative-cng-amt,SYN-CUST-0008,1,The ride is uncomfortable and performance feels inconsistent.,2024-07-11,synthetic
+SYN-FEEDBACK-000208,kia-sorento:htk-6s-diesel-at,SYN-CUST-0033,3,The engine is adequate; mileage and comfort are about what I expected.,2024-06-06,synthetic
+SYN-FEEDBACK-000209,tata-sierra:accomplished-plus-diesel-mt,SYN-CUST-0078,1,"Reliability has been a concern, and the engine needs attention.",2024-05-28,synthetic
+SYN-FEEDBACK-000210,kia-sorento:htk-a-6s-diesel-at,SYN-CUST-0051,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-02-19,synthetic
+SYN-FEEDBACK-000211,mahindra-thar-roxx:mx3-p-at,SYN-CUST-0019,3,The engine is adequate; mileage and comfort are about what I expected.,2025-04-12,synthetic
+SYN-FEEDBACK-000212,maruti-brezza:zxi-plus-turbo-mt,SYN-CUST-0023,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-12-27,synthetic
+SYN-FEEDBACK-000213,kia-seltos:htk-diesel-mt,SYN-CUST-0021,3,Comfort is reasonable; fuel efficiency could be better.,2023-02-10,synthetic
+SYN-FEEDBACK-000214,kia-seltos:gtx-petrol-ivt,SYN-CUST-0032,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-05-14,synthetic
+SYN-FEEDBACK-000215,mg-comet-ev:exclusive,SYN-CUST-0002,3,Comfort is reasonable; fuel efficiency could be better.,2023-09-24,synthetic
+SYN-FEEDBACK-000216,tata-sierra-ev:pure-s-63,SYN-CUST-0006,4,The engine response is smooth and the features feel good for the price.,2023-01-25,synthetic
+SYN-FEEDBACK-000217,skoda-slavia:prestige-dsg,SYN-CUST-0002,4,Comfort and reliability have both been positive in my experience.,2023-01-26,synthetic
+SYN-FEEDBACK-000218,skoda-kodiaq:selection-lk-dsg,SYN-CUST-0073,5,The engine response is smooth and the features feel good for the price.,2025-07-25,synthetic
+SYN-FEEDBACK-000219,hyundai-grand-i10-nios:asta-petrol-amt,SYN-CUST-0008,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2023-10-08,synthetic
+SYN-FEEDBACK-000220,citroen-basaltx:max-na-mt,SYN-CUST-0038,3,Comfort is reasonable; fuel efficiency could be better.,2023-07-18,synthetic
+SYN-FEEDBACK-000221,toyota-innova-hycross:vx-8s-hybrid,SYN-CUST-0030,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-03-01,synthetic
+SYN-FEEDBACK-000222,toyota-fortuner:neo-drive-at,SYN-CUST-0050,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-07-08,synthetic
+SYN-FEEDBACK-000223,kia-syros:htk-plus-o-diesel-at,SYN-CUST-0037,2,Engine noise is high and fuel efficiency is disappointing.,2024-03-04,synthetic
+SYN-FEEDBACK-000224,hyundai-venue:hx7-diesel-mt,SYN-CUST-0006,4,The engine response is smooth and the features feel good for the price.,2023-06-29,synthetic
+SYN-FEEDBACK-000225,tata-punch:adventure-petrol-amt,SYN-CUST-0055,4,Comfort and reliability have both been positive in my experience.,2023-12-22,synthetic
+SYN-FEEDBACK-000226,mahindra-be-6:sporteq-three-59,SYN-CUST-0064,5,Comfort and reliability have both been positive in my experience.,2023-07-09,synthetic
+SYN-FEEDBACK-000227,skoda-kushaq:classic-plus-at,SYN-CUST-0019,3,"The car is acceptable overall, though the price is worth comparing.",2023-10-25,synthetic
+SYN-FEEDBACK-000228,tata-tiago:pure-cng-mt,SYN-CUST-0009,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2025-07-27,synthetic
+SYN-FEEDBACK-000229,mahindra-xuv-7xo:ax7t-6s-diesel-mt,SYN-CUST-0024,5,Comfort and reliability have both been positive in my experience.,2024-09-05,synthetic
+SYN-FEEDBACK-000230,hyundai-aura:sx-cng-mt,SYN-CUST-0053,5,The engine response is smooth and the features feel good for the price.,2025-07-23,synthetic
+SYN-FEEDBACK-000231,mahindra-scorpio-n:z8s-diesel-at,SYN-CUST-0069,5,The engine response is smooth and the features feel good for the price.,2025-12-16,synthetic
+SYN-FEEDBACK-000232,tata-sierra-ev:adventure-63,SYN-CUST-0074,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2025-03-17,synthetic
+SYN-FEEDBACK-000233,mahindra-thar-roxx:mx5-d-at,SYN-CUST-0003,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-02-28,synthetic
+SYN-FEEDBACK-000234,toyota-urban-cruiser-hyryder:v-neodrive-mt,SYN-CUST-0045,2,Maintenance feels expensive for the price of this car.,2023-04-30,synthetic
+SYN-FEEDBACK-000235,mahindra-xev-9e:pack-two-79,SYN-CUST-0054,4,The engine response is smooth and the features feel good for the price.,2025-12-30,synthetic
+SYN-FEEDBACK-000236,mahindra-thar:zxt-d15-mt,SYN-CUST-0019,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2023-09-04,synthetic
+SYN-FEEDBACK-000237,tata-punch:pure-plus-petrol-mt,SYN-CUST-0075,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-07-22,synthetic
+SYN-FEEDBACK-000238,kia-sonet:htk-plus-diesel-mt,SYN-CUST-0011,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2024-12-05,synthetic
+SYN-FEEDBACK-000239,citroen-c3x:turbo-shine-mt,SYN-CUST-0024,5,The engine response is smooth and the features feel good for the price.,2025-03-05,synthetic
+SYN-FEEDBACK-000240,maruti-invicto:alpha-plus-hybrid,SYN-CUST-0053,3,Comfort is reasonable; fuel efficiency could be better.,2024-08-16,synthetic
+SYN-FEEDBACK-000241,citroen-ec3x:live,SYN-CUST-0005,4,The engine response is smooth and the features feel good for the price.,2023-10-02,synthetic
+SYN-FEEDBACK-000242,citroen-c3x:feel-o-mt,SYN-CUST-0059,5,Comfort and reliability have both been positive in my experience.,2025-04-22,synthetic
+SYN-FEEDBACK-000243,mahindra-thar:zxt-p-4wd-mt,SYN-CUST-0012,5,The engine response is smooth and the features feel good for the price.,2023-11-09,synthetic
+SYN-FEEDBACK-000244,kia-carens-clavis:x-line-turbo-dct,SYN-CUST-0051,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2023-04-08,synthetic
+SYN-FEEDBACK-000245,tata-harrier:pure-x-petrol-at,SYN-CUST-0049,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2025-02-27,synthetic
+SYN-FEEDBACK-000246,tata-sierra:pure-petrol-dca,SYN-CUST-0014,3,The engine is adequate; mileage and comfort are about what I expected.,2024-01-09,synthetic
+SYN-FEEDBACK-000247,hyundai-alcazar:corporate-diesel-mt,SYN-CUST-0031,5,The engine response is smooth and the features feel good for the price.,2024-10-01,synthetic
+SYN-FEEDBACK-000248,maruti-victoris:lxi-cng-mt,SYN-CUST-0002,5,The engine response is smooth and the features feel good for the price.,2024-02-20,synthetic
+SYN-FEEDBACK-000249,maruti-wagon-r:lxi-petrol-1-0-mt,SYN-CUST-0035,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2023-03-08,synthetic
+SYN-FEEDBACK-000250,byd-atto-3:dynamic,SYN-CUST-0007,2,Engine noise is high and fuel efficiency is disappointing.,2025-07-02,synthetic
+SYN-FEEDBACK-000251,hyundai-i20:magna-petrol-mt,SYN-CUST-0037,5,The engine response is smooth and the features feel good for the price.,2024-11-25,synthetic
+SYN-FEEDBACK-000252,hyundai-aura:s-corporate-petrol-mt,SYN-CUST-0013,3,Comfort is reasonable; fuel efficiency could be better.,2024-11-05,synthetic
+SYN-FEEDBACK-000253,maruti-dzire:zxi-petrol-mt,SYN-CUST-0076,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-10-01,synthetic
+SYN-FEEDBACK-000254,nissan-tekton:n-connecta-t160-mt,SYN-CUST-0060,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2023-10-22,synthetic
+SYN-FEEDBACK-000255,mahindra-thar-roxx:mx3-p-at,SYN-CUST-0021,2,"Reliability has been a concern, and the engine needs attention.",2023-10-25,synthetic
+SYN-FEEDBACK-000256,toyota-urban-cruiser-hyryder:s-cng-mt,SYN-CUST-0056,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-12-20,synthetic
+SYN-FEEDBACK-000257,mahindra-thar-roxx:ax7l-d-at-4wd,SYN-CUST-0020,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2023-05-31,synthetic
+SYN-FEEDBACK-000258,citroen-aircrossx:you-mt,SYN-CUST-0012,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2024-08-18,synthetic
+SYN-FEEDBACK-000259,tata-curvv:smart-diesel-mt,SYN-CUST-0009,5,Comfort and reliability have both been positive in my experience.,2024-07-06,synthetic
+SYN-FEEDBACK-000260,hyundai-creta:king-diesel-at,SYN-CUST-0059,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-12-23,synthetic
+SYN-FEEDBACK-000261,mahindra-bolero-neo:n8-diesel-mt,SYN-CUST-0018,3,Comfort is reasonable; fuel efficiency could be better.,2025-05-21,synthetic
+SYN-FEEDBACK-000262,nissan-tekton:tekna-plus-t160-mt,SYN-CUST-0053,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-07-13,synthetic
+SYN-FEEDBACK-000263,hyundai-ioniq-5:long-range-rwd,SYN-CUST-0011,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-09-12,synthetic
+SYN-FEEDBACK-000264,mahindra-xuv-3xo:mx3-petrol-at,SYN-CUST-0008,1,Engine noise is high and fuel efficiency is disappointing.,2023-03-20,synthetic
+SYN-FEEDBACK-000265,kia-sonet:htk-plus-petrol-mt,SYN-CUST-0021,3,The engine is adequate; mileage and comfort are about what I expected.,2024-07-13,synthetic
+SYN-FEEDBACK-000266,kia-sorento:htx-hybrid-awd-at,SYN-CUST-0012,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2025-06-22,synthetic
+SYN-FEEDBACK-000267,tata-harrier:pure-x-petrol-at,SYN-CUST-0011,3,The engine is adequate; mileage and comfort are about what I expected.,2025-06-04,synthetic
+SYN-FEEDBACK-000268,tata-tiago:creative-cng-amt,SYN-CUST-0043,3,"Performance is fine, but maintenance costs are not clear yet.",2024-01-13,synthetic
+SYN-FEEDBACK-000269,hyundai-verna:hx8-turbo-dct,SYN-CUST-0061,1,The ride is uncomfortable and performance feels inconsistent.,2025-08-07,synthetic
+SYN-FEEDBACK-000270,tata-curvv:pure-plus-petrol-mt,SYN-CUST-0061,4,The engine response is smooth and the features feel good for the price.,2023-10-31,synthetic
+SYN-FEEDBACK-000271,hyundai-exter:hx3-petrol-mt,SYN-CUST-0047,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2025-01-02,synthetic
+SYN-FEEDBACK-000272,kia-carens-clavis-ev:htx-e-er,SYN-CUST-0055,5,Comfort and reliability have both been positive in my experience.,2023-02-25,synthetic
+SYN-FEEDBACK-000273,kia-seltos:hte-o-petrol-mt,SYN-CUST-0052,4,Comfort and reliability have both been positive in my experience.,2023-05-09,synthetic
+SYN-FEEDBACK-000274,tata-nexon-ev:fearless-plus-mr,SYN-CUST-0034,1,Engine noise is high and fuel efficiency is disappointing.,2025-10-07,synthetic
+SYN-FEEDBACK-000275,mg-hector-tomahawk-phev:exclusive,SYN-CUST-0039,1,Maintenance feels expensive for the price of this car.,2025-04-11,synthetic
+SYN-FEEDBACK-000276,hyundai-creta:sx-premium-petrol-mt,SYN-CUST-0069,1,"Reliability has been a concern, and the engine needs attention.",2025-07-16,synthetic
+SYN-FEEDBACK-000277,hyundai-creta-n-line:n10-mt,SYN-CUST-0002,1,Engine noise is high and fuel efficiency is disappointing.,2025-01-27,synthetic
+SYN-FEEDBACK-000278,toyota-fortuner:4x2-petrol-at,SYN-CUST-0020,5,The engine response is smooth and the features feel good for the price.,2024-09-01,synthetic
+SYN-FEEDBACK-000279,maruti-celerio:zxi-petrol-mt,SYN-CUST-0053,3,The engine is adequate; mileage and comfort are about what I expected.,2023-08-26,synthetic
+SYN-FEEDBACK-000280,tata-nexon:fearless-plus-diesel-amt,SYN-CUST-0058,1,Engine noise is high and fuel efficiency is disappointing.,2023-09-21,synthetic
+SYN-FEEDBACK-000281,kia-sorento:hte-hybrid-at,SYN-CUST-0070,3,Comfort is reasonable; fuel efficiency could be better.,2024-01-14,synthetic
+SYN-FEEDBACK-000282,kia-carens-clavis-ev:x-line-er,SYN-CUST-0074,4,Comfort and reliability have both been positive in my experience.,2024-01-22,synthetic
+SYN-FEEDBACK-000283,hyundai-alcazar:platinum-petrol-mt,SYN-CUST-0016,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-08-17,synthetic
+SYN-FEEDBACK-000284,tata-altroz:pure-diesel-mt,SYN-CUST-0070,5,Comfort and reliability have both been positive in my experience.,2024-11-27,synthetic
+SYN-FEEDBACK-000285,honda-elevate:sv-mt,SYN-CUST-0048,1,Maintenance feels expensive for the price of this car.,2025-06-14,synthetic
+SYN-FEEDBACK-000286,maruti-victoris:vxi-cng-mt,SYN-CUST-0056,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2024-07-28,synthetic
+SYN-FEEDBACK-000287,mg-hector:sharp-pro-mt,SYN-CUST-0003,3,The engine is adequate; mileage and comfort are about what I expected.,2023-07-03,synthetic
+SYN-FEEDBACK-000288,maruti-brezza:zxi-cng-mt,SYN-CUST-0057,3,"Performance is fine, but maintenance costs are not clear yet.",2025-11-04,synthetic
+SYN-FEEDBACK-000289,tata-altroz:accomplished-s-cng-mt,SYN-CUST-0049,4,The engine response is smooth and the features feel good for the price.,2025-06-18,synthetic
+SYN-FEEDBACK-000290,tata-harrier:fearless-x-petrol-mt,SYN-CUST-0060,2,"Reliability has been a concern, and the engine needs attention.",2024-11-26,synthetic
+SYN-FEEDBACK-000291,jeep-meridian:overland-at-4x4,SYN-CUST-0037,2,The ride is uncomfortable and performance feels inconsistent.,2024-03-17,synthetic
+SYN-FEEDBACK-000292,hyundai-grand-i10-nios:asta-petrol-amt,SYN-CUST-0031,3,Comfort is reasonable; fuel efficiency could be better.,2025-03-22,synthetic
+SYN-FEEDBACK-000293,nissan-magnite:tekna-plus-turbo-cvt,SYN-CUST-0048,5,Comfort and reliability have both been positive in my experience.,2023-10-26,synthetic
+SYN-FEEDBACK-000294,kia-syros:htx-diesel-at,SYN-CUST-0072,2,Maintenance feels expensive for the price of this car.,2025-04-08,synthetic
+SYN-FEEDBACK-000295,tata-tiago:creative-plus-petrol-mt,SYN-CUST-0050,3,Comfort is reasonable; fuel efficiency could be better.,2025-04-05,synthetic
+SYN-FEEDBACK-000296,hyundai-aura:sx-o-petrol-mt,SYN-CUST-0013,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2025-04-08,synthetic
+SYN-FEEDBACK-000297,tata-tiago:pure-plus-cng-mt,SYN-CUST-0071,3,"Performance is fine, but maintenance costs are not clear yet.",2024-05-27,synthetic
+SYN-FEEDBACK-000298,kia-carens-clavis:htk-plus-o-turbo-mt,SYN-CUST-0002,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2023-02-14,synthetic
+SYN-FEEDBACK-000299,maruti-victoris:zxi-petrol-mt,SYN-CUST-0049,1,Maintenance feels expensive for the price of this car.,2023-06-19,synthetic
+SYN-FEEDBACK-000300,tata-curvv:smart-petrol-mt,SYN-CUST-0031,3,"Performance is fine, but maintenance costs are not clear yet.",2024-11-06,synthetic
+SYN-FEEDBACK-000301,kia-seltos:x-line-diesel-at,SYN-CUST-0049,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2024-04-24,synthetic
+SYN-FEEDBACK-000302,mahindra-xuv-7xo:ax7-petrol-mt,SYN-CUST-0003,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2023-10-21,synthetic
+SYN-FEEDBACK-000303,tata-curvv:creative-plus-gdi-dca,SYN-CUST-0019,2,The ride is uncomfortable and performance feels inconsistent.,2023-08-04,synthetic
+SYN-FEEDBACK-000304,kia-seltos:htk-diesel-mt,SYN-CUST-0047,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2025-08-28,synthetic
+SYN-FEEDBACK-000305,mg-comet-ev:exclusive-fc,SYN-CUST-0010,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2023-02-14,synthetic
+SYN-FEEDBACK-000306,kia-carens-clavis:htx-o-a-turbo-dct,SYN-CUST-0041,3,"The car is acceptable overall, though the price is worth comparing.",2025-01-29,synthetic
+SYN-FEEDBACK-000307,kia-seltos:htk-petrol-ivt,SYN-CUST-0073,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2023-12-22,synthetic
+SYN-FEEDBACK-000308,hyundai-verna:hx10-turbo-dct,SYN-CUST-0077,1,Maintenance feels expensive for the price of this car.,2025-07-20,synthetic
+SYN-FEEDBACK-000309,maruti-grand-vitara:delta-petrol-at,SYN-CUST-0078,3,The engine is adequate; mileage and comfort are about what I expected.,2023-08-07,synthetic
+SYN-FEEDBACK-000310,maruti-fronx:delta-plus-turbo-mt,SYN-CUST-0047,4,The engine response is smooth and the features feel good for the price.,2023-10-07,synthetic
+SYN-FEEDBACK-000311,nissan-magnite:acenta-turbo-cvt,SYN-CUST-0017,5,Comfort and reliability have both been positive in my experience.,2024-03-03,synthetic
+SYN-FEEDBACK-000312,maruti-alto-k10:lxi-petrol-mt,SYN-CUST-0071,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-06-12,synthetic
+SYN-FEEDBACK-000313,maruti-brezza:zxi-plus-turbo-mt,SYN-CUST-0033,4,The engine response is smooth and the features feel good for the price.,2025-02-07,synthetic
+SYN-FEEDBACK-000314,mahindra-xuv-7xo:ax7l-diesel-mt,SYN-CUST-0076,2,Maintenance feels expensive for the price of this car.,2023-07-19,synthetic
+SYN-FEEDBACK-000315,kia-carens-clavis:htk-plus-diesel-at,SYN-CUST-0058,2,The ride is uncomfortable and performance feels inconsistent.,2025-08-14,synthetic
+SYN-FEEDBACK-000316,hyundai-aura:sx-plus-petrol-amt,SYN-CUST-0026,3,"Performance is fine, but maintenance costs are not clear yet.",2025-01-14,synthetic
+SYN-FEEDBACK-000317,volkswagen-virtus:comfortline-mt,SYN-CUST-0066,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-03-31,synthetic
+SYN-FEEDBACK-000318,mahindra-xev-9e:pack-one-59,SYN-CUST-0051,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2025-10-12,synthetic
+SYN-FEEDBACK-000319,kia-seltos:htk-petrol-ivt,SYN-CUST-0024,3,"The car is acceptable overall, though the price is worth comparing.",2025-04-26,synthetic
+SYN-FEEDBACK-000320,skoda-kylaq:sportline-mt,SYN-CUST-0019,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2024-12-12,synthetic
+SYN-FEEDBACK-000321,citroen-c3x:live-mt,SYN-CUST-0043,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-01-23,synthetic
+SYN-FEEDBACK-000322,byd-sealion-7:dynamic,SYN-CUST-0009,3,"Performance is fine, but maintenance costs are not clear yet.",2024-03-18,synthetic
+SYN-FEEDBACK-000323,kia-carens-clavis-ev:htk-plus-42,SYN-CUST-0036,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-07-18,synthetic
+SYN-FEEDBACK-000324,tata-punch:accomplished-plus-s-cng-amt,SYN-CUST-0026,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-09-07,synthetic
+SYN-FEEDBACK-000325,maruti-celerio:vxi-petrol-amt,SYN-CUST-0016,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2024-06-14,synthetic
+SYN-FEEDBACK-000326,kia-syros:htx-o-petrol-dct,SYN-CUST-0074,4,Comfort and reliability have both been positive in my experience.,2025-01-08,synthetic
+SYN-FEEDBACK-000327,citroen-aircrossx:turbo-max-7-mt,SYN-CUST-0060,3,"The car is acceptable overall, though the price is worth comparing.",2023-01-30,synthetic
+SYN-FEEDBACK-000328,tata-aeris:pure-petrol-amt,SYN-CUST-0068,4,Comfort and reliability have both been positive in my experience.,2025-11-30,synthetic
+SYN-FEEDBACK-000329,citroen-aircrossx:max-na-mt,SYN-CUST-0054,5,Comfort and reliability have both been positive in my experience.,2023-07-27,synthetic
+SYN-FEEDBACK-000330,hyundai-aura:s-cng-mt,SYN-CUST-0072,3,Comfort is reasonable; fuel efficiency could be better.,2025-02-03,synthetic
+SYN-FEEDBACK-000331,renault-triber:emotion-turbo-mt,SYN-CUST-0016,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2025-06-16,synthetic
+SYN-FEEDBACK-000332,nissan-magnite:tekna-amt,SYN-CUST-0014,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-01-05,synthetic
+SYN-FEEDBACK-000333,mahindra-thar:lxt-d22-4wd-mt,SYN-CUST-0048,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2024-01-24,synthetic
+SYN-FEEDBACK-000334,mahindra-xuv-3xo:mx2-pro-petrol-mt,SYN-CUST-0007,2,Engine noise is high and fuel efficiency is disappointing.,2023-03-04,synthetic
+SYN-FEEDBACK-000335,mahindra-xuv-3xo:mx3-diesel-amt,SYN-CUST-0022,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2025-01-09,synthetic
+SYN-FEEDBACK-000336,toyota-glanza:v-petrol-mt,SYN-CUST-0075,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-10-25,synthetic
+SYN-FEEDBACK-000337,toyota-urban-cruiser-taisor:e-cng-mt,SYN-CUST-0062,5,Comfort and reliability have both been positive in my experience.,2024-04-19,synthetic
+SYN-FEEDBACK-000338,hyundai-exter:hx3-cng-mt,SYN-CUST-0012,3,"Performance is fine, but maintenance costs are not clear yet.",2025-07-08,synthetic
+SYN-FEEDBACK-000339,skoda-slavia:prestige-mt,SYN-CUST-0027,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2024-04-22,synthetic
+SYN-FEEDBACK-000340,maruti-brezza:vxi-cng-mt,SYN-CUST-0028,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2023-01-22,synthetic
+SYN-FEEDBACK-000341,kia-seltos:gtx-petrol-ivt,SYN-CUST-0076,5,Comfort and reliability have both been positive in my experience.,2024-10-07,synthetic
+SYN-FEEDBACK-000342,tata-curvv:smart-petrol-mt,SYN-CUST-0017,3,"Performance is fine, but maintenance costs are not clear yet.",2025-09-04,synthetic
+SYN-FEEDBACK-000343,tata-sierra-ev:empowered-63,SYN-CUST-0052,1,Engine noise is high and fuel efficiency is disappointing.,2025-09-07,synthetic
+SYN-FEEDBACK-000344,mahindra-xuv-7xo:ax7t-diesel-mt,SYN-CUST-0074,4,The engine response is smooth and the features feel good for the price.,2024-08-31,synthetic
+SYN-FEEDBACK-000345,tata-curvv:accomplished-plus-gdi-mt,SYN-CUST-0003,2,Maintenance feels expensive for the price of this car.,2023-08-08,synthetic
+SYN-FEEDBACK-000346,mahindra-xuv-3xo:ax7-diesel-mt,SYN-CUST-0046,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2025-10-15,synthetic
+SYN-FEEDBACK-000347,maruti-victoris:zxi-plus-hybrid,SYN-CUST-0020,5,"Fuel efficiency is impressive, with manageable maintenance so far.",2025-04-07,synthetic
+SYN-FEEDBACK-000348,maruti-eeco:ac-cng-mt,SYN-CUST-0048,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2025-05-09,synthetic
+SYN-FEEDBACK-000349,tata-sierra:accomplished-plus-turbo-at,SYN-CUST-0038,3,Comfort is reasonable; fuel efficiency could be better.,2025-04-07,synthetic
+SYN-FEEDBACK-000350,kia-seltos:hte-diesel-mt,SYN-CUST-0064,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2025-10-20,synthetic
+SYN-FEEDBACK-000351,renault-kiger:techno-energy-mt,SYN-CUST-0015,3,The engine is adequate; mileage and comfort are about what I expected.,2023-08-08,synthetic
+SYN-FEEDBACK-000352,mahindra-xuv-3xo:ax5-diesel-amt,SYN-CUST-0036,4,"Fuel efficiency is impressive, with manageable maintenance so far.",2025-11-04,synthetic
+SYN-FEEDBACK-000353,tata-tiago:pure-plus-cng-mt,SYN-CUST-0035,5,The engine response is smooth and the features feel good for the price.,2024-03-24,synthetic
+SYN-FEEDBACK-000354,kia-syros:htx-o-petrol-dct,SYN-CUST-0037,3,The engine is adequate; mileage and comfort are about what I expected.,2024-11-21,synthetic
+SYN-FEEDBACK-000355,mg-astor:select-mt,SYN-CUST-0040,4,The engine response is smooth and the features feel good for the price.,2025-07-24,synthetic
+SYN-FEEDBACK-000356,hyundai-aura:e-cng-mt,SYN-CUST-0043,3,"The car is acceptable overall, though the price is worth comparing.",2023-11-06,synthetic
+SYN-FEEDBACK-000357,citroen-c3x:turbo-shine-at,SYN-CUST-0003,3,"Performance is fine, but maintenance costs are not clear yet.",2025-04-11,synthetic
+SYN-FEEDBACK-000358,skoda-kushaq:signature-mt,SYN-CUST-0046,5,Mileage feels strong for everyday city travel and the cabin is comfortable.,2023-01-20,synthetic
+SYN-FEEDBACK-000359,maruti-baleno:zeta-cng-mt,SYN-CUST-0006,1,The ride is uncomfortable and performance feels inconsistent.,2025-07-04,synthetic
+SYN-FEEDBACK-000360,mahindra-thar:zxt-d22-rwd-at,SYN-CUST-0019,4,Mileage feels strong for everyday city travel and the cabin is comfortable.,2023-11-25,synthetic

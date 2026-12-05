@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="/preview/drivewise-mark.svg">
+  <title>DriveWise India · Dealership overview</title>
+  <link rel="stylesheet" href="/preview/style.css">
+  <script defer src="/preview/workspace.js?v=sales-locks-1"></script>
+  <script defer src="/preview/app.js?v=sales-locks-1"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Dealership sidebar">
+      <a class="identity" href="#dashboard" aria-label="DriveWise India dashboard">
+        <img class="brand-mark" src="/preview/drivewise-mark.svg" alt="">
+        <span class="brand-wordmark"><strong>DriveWise</strong><small>INDIA</small></span>
+      </a>
+      <div class="nav-groups">
+        <div class="nav-title">Workspace</div>
+        <nav aria-label="Workspace">
+          <a data-dest="dashboard" href="#dashboard"><i data-icon="dashboard"></i>Dashboard</a>
+          <a data-dest="catalogue" href="#catalogue"><i data-icon="car"></i>Car catalogue</a>
+          <a data-dest="inventory" href="#inventory"><i data-icon="inventory"></i>Inventory</a>
+          <a data-dest="sales" href="#sales"><i data-icon="receipt"></i>Sales</a>
+          <a data-dest="customers" href="#customers"><i data-icon="feedback"></i>Customers</a>
+        </nav>
+        <div class="nav-title admin-nav-title" hidden>Administration</div>
+        <nav aria-label="Administration">
+          <a data-dest="accounts" href="#accounts" hidden><i data-icon="feedback"></i>Admin accounts</a>
+          <a data-dest="activity" href="#activity" hidden><i data-icon="report"></i>Admin activity</a>
+        </nav>
+        <div class="nav-title">Insights</div>
+        <nav aria-label="Insights">
+          <a data-dest="feedback" href="#feedback"><i data-icon="feedback"></i>Customer feedback</a>
+          <a data-dest="reports" href="#reports"><i data-icon="report"></i>Reports</a>
+          <a data-dest="predictions" href="#predictions"><i data-icon="trend"></i>Predictions</a>
+        </nav>
+      </div>
+      <a class="sidebar-project" href="/project"><span class="project-card-mark">DW</span><span><b>Project overview</b><small>Data, model & implementation</small></span><i>↗</i></a>
+    </aside>
+    <div class="shell">
+      <header class="topbar">
+        <button class="icon-button menu" id="menu" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="false"><i data-icon="menu"></i></button>
+        <span class="crumb">Workspace</span><span class="slash">/</span><b id="crumb-page">Dashboard</b>
+        <div class="account-bar" id="account-bar"></div>
+      </header>
+      <main id="main" tabindex="-1"></main>
+    </div>
+  </div>
+  <dialog id="api-dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="announcement" role="status" aria-live="polite"></div>
+  <noscript><p>Enable JavaScript to use the DriveWise India dealership dashboard.</p></noscript>
+</body>
+</html>

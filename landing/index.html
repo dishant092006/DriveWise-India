@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7f5">
+  <title>DriveWise India · Project overview</title>
+  <link rel="icon" type="image/svg+xml" href="/preview/drivewise-mark.svg">
+  <link rel="stylesheet" href="/project-assets/style.css?v=20261205-2">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/project"><img src="/preview/drivewise-mark.svg" alt=""><span><b>DriveWise</b><small>INDIA</small></span></a>
+    <nav aria-label="Page sections"><a href="#features">Features</a><a href="#technology">Technology</a><a href="#data">Data & model</a><a href="#implementation">Implementation</a></nav>
+    <div class="top-actions"><a class="text-link" href="/">Open app</a><a class="button" href="/admin">Admin workspace <span>↗</span></a></div>
+  </header>
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> Academic minor project · 2026</span>
+        <h1>Indian car data,<br><em>made useful.</em></h1>
+        <p>Explore vehicles and INR prices, estimate prices for new entries, and manage the dealership journey from one practical workspace.</p>
+        <div class="hero-actions"><a class="button primary" href="/">Explore the application <span>→</span></a><a class="button secondary" href="#implementation">See how it works</a></div>
+        <div class="hero-note"><span class="road-icon">↗</span><span><b>Built for Indian vehicle records</b><small>Catalogue · pricing · inventory · sales · feedback</small></span></div>
+      </div>
+      <div class="hero-art" aria-label="Stylized road leading toward a car">
+        <div class="sun"></div><div class="route route-back"></div><div class="route route-front"></div>
+        <div class="car-card"><div class="mini-car"><span></span></div><div><b>Price estimate</b><strong>₹ 12.8 lakh</strong><small>Illustrative model output</small></div><span class="pin">INR</span></div>
+        <div class="art-label"><span>DW</span><div><b>DriveWise India</b><small>Vehicle intelligence workspace</small></div></div>
+      </div>
+    </section>
+    <section class="stats" aria-label="Catalogue summary">
+      <article><b>1,167</b><span>public catalogue variants</span></article><article><b>17</b><span>vehicle brands</span></article><article><b>130</b><span>distinct models</span></article><article><b>₹ INR</b><span>price currency throughout</span></article>
+    </section>
+    <section class="section" id="features">
+      <div class="section-heading"><div><span class="eyebrow">What it does</span><h2>A dealership workflow, end to end.</h2></div><p>Public catalogue browsing for customers, operational tools for the admin team, and one dataset-backed view of the business.</p></div>
+      <div class="feature-grid">
+        <article class="feature"><span class="feature-icon">01</span><h3>Explore cars</h3><p>Search the catalogue, compare Indian-market variants, view photos, specifications and prices in rupees.</p></article>
+        <article class="feature"><span class="feature-icon">02</span><h3>Estimate a new car</h3><p>A trained Ridge regression pipeline estimates a price when an administrator adds a vehicle without a price.</p></article>
+        <article class="feature"><span class="feature-icon">03</span><h3>Run the dealership</h3><p>Manage vehicle records, photos, stock adjustments, customer profiles, sales and feedback.</p></article>
+        <article class="feature"><span class="feature-icon">04</span><h3>Understand activity</h3><p>Dashboard KPIs, monthly sales charts, vehicle-mix doughnut, reports and feedback analysis.</p></article>
+        <article class="feature"><span class="feature-icon">05</span><h3>Manage access</h3><p>User registration and login, role-gated admin access, extra admins, account suspension and forced password reset.</p></article>
+        <article class="feature"><span class="feature-icon">06</span><h3>Keep project data manageable</h3><p>Validated car CSV import/export, administrator audit history and downloadable SQLite backup.</p></article>
+      </div>
+    </section>
+    <section class="split-section" id="technology">
+      <div class="section-heading"><div><span class="eyebrow">Technology</span><h2>Small, explainable stack.</h2></div><p>Designed as a local academic project that is straightforward to run, inspect and demonstrate.</p></div>
+      <div class="tech-list"><div><b>Python · Flask</b><span>HTTP routes, JSON API, server-side validation and session authorization.</span></div><div><b>SQLite</b><span>Relational store for cars, accounts, customers, sales, stock, reviews and audit events.</span></div><div><b>Pandas</b><span>Catalogue ingestion, cleaning and normalization of public source data.</span></div><div><b>scikit-learn</b><span>DictVectorizer + Ridge regression price estimator, with held-out model-family evaluation.</span></div><div><b>HTML · CSS · JavaScript</b><span>Responsive dashboard, catalogue, admin workspace and project landing page.</span></div><div><b>Pillow</b><span>Image validation, resizing and storage for administrator-uploaded vehicle photos.</span></div></div>
+    </section>
+    <section class="section data-section" id="data">
+      <div class="section-heading"><div><span class="eyebrow">Data & model</span><h2>Source-aware, with limits stated.</h2></div><p>Real catalogue data powers the price estimator. Demonstration transactions stay labelled and separate from market claims.</p></div>
+      <div class="data-grid">
+        <article class="data-card"><span class="data-index">DATASET 01</span><h3>Indian car catalogue</h3><p><b>VariantWise Open Dataset</b> snapshot, dated 30 September 2026: 1,167 variants, 17 brands and 130 models, with Delhi ex-showroom prices and INR currency.</p><p>Raw file: <code>datasets/raw/variantwise_catalogue.csv</code><br>Processed catalogue: <code>datasets/processed/car_catalogue.csv</code></p><a href="https://github.com/kanishkamendevell/variantwise-open-data" target="_blank" rel="noopener">Source repository ↗</a><small>CC BY 4.0 · attribution: VariantWise</small></article>
+        <article class="data-card"><span class="data-index">DATASET 02</span><h3>Used-car listings</h3><p>Local public listing files are kept under <code>datasets/raw/</code>, including <code>used_car_data.csv</code> and <code>used_car_specs.csv</code>. Imported records can add historical listings, mileage, year and engine details where available.</p><p>The catalogue and used listings have different coverage and price contexts. Missing fields remain unknown; catalogue and used-car prices should not be treated as interchangeable.</p></article>
+        <article class="data-card model-card"><span class="data-index">PRICE MODEL</span><h3>How estimation works</h3><ol><li>Normalize brand, model, variant, fuel, gearbox and seats.</li><li>Vectorize categorical features and fit Ridge regression to log price.</li><li>Hold out whole model families for an unseen-model evaluation.</li><li>Refit on the public catalogue for new-entry estimates.</li></ol><div class="eval-strip"><span>Training variants <b id="training-count">1,167</b></span><span>Held-out variants <b id="held-out-count">—</b></span><span>Unseen-model MAE <b id="held-out-mae">Loading…</b></span></div><p class="caveat">An estimate is a starting point, not an appraisal or a live market quote. Public catalogue data does not include mileage, model year or normalized engine capacity for every variant.</p></article>
+      </div>
+      <div class="integrity-note"><b>Data & model limits</b><span>Sample sales and feedback used for academic chart demonstrations are synthetic and explicitly source-labelled. They are not real dealership performance or Indian-market demand. The price model is trained on the public catalogue, not on synthetic sales. Feedback sentiment is a rule-based English heuristic, not a trained sentiment model.</span></div>
+    </section>
+    <section class="section implementation-section" id="implementation">
+      <div class="section-heading"><div><span class="eyebrow">Implementation</span><h2>From source file to admin action.</h2></div><p>A simple presentation-ready view of how the parts fit together.</p></div>
+      <div class="flow"><div><small>01 · SOURCE</small><b>Open CSV datasets</b><span>Attribution, validation and field checks</span></div><i>→</i><div><small>02 · PREPARE</small><b>Clean & normalize</b><span>INR prices, categories, stable variant keys</span></div><i>→</i><div><small>03 · SERVE</small><b>Flask + SQLite</b><span>Authenticated routes and relational records</span></div><i>→</i><div><small>04 · USE</small><b>DriveWise workspace</b><span>Catalogue, estimates, dashboard and admin tools</span></div></div>
+      <div class="implementation-grid"><article><h3>Security & roles</h3><p>Passwords are hashed; sessions are database-backed; administrator endpoints require the admin role. Temporary password resets require a password change at next sign-in.</p></article><article><h3>Admin operations</h3><p>Admins can add and edit cars, upload photos, record stock and sales, analyze feedback, import/export CSV and download a database backup.</p></article><article><h3>Presentation flow</h3><p>Start with the catalogue and a car detail page, show an estimate for a new vehicle, then demonstrate stock/sales, KPI charts, feedback and audit history.</p></article></div>
+    </section>
+    <footer><a class="brand footer-brand" href="#top"><img src="/preview/drivewise-mark.svg" alt=""><span><b>DriveWise</b><small>INDIA</small></span></a><span>Car price intelligence & dealership analytics · Academic minor project</span><div><a href="/">Open app</a><a href="/admin">Admin workspace</a></div></footer>
+  </main>
+  <script>
+    fetch('/api/catalogue-summary').then(response => response.ok ? response.json() : Promise.reject())
+      .then(summary => {
+        const model = summary.model || {};
+        const number = value => new Intl.NumberFormat('en-IN').format(Number(value) || 0);
+        document.querySelector('#training-count').textContent = number(model.training_variants);
+        document.querySelector('#held-out-count').textContent = number(model.held_out_variants);
+        document.querySelector('#held-out-mae').textContent = '₹' + number(model.unseen_model_mae_inr);
+      }).catch(() => { document.querySelector('#held-out-mae').textContent = 'See app metrics'; });
+  </script>
+</body>
+</html>

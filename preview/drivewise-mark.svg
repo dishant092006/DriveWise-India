@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">DriveWise India</title>
+  <rect width="48" height="48" rx="13" fill="#087f72"/>
+  <path d="M12 39c0-6 3-9 9-12l7-4c6-3 8-7 8-13V9" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="8"/>
+  <path d="M12 39c0-6 3-9 9-12l7-4c6-3 8-7 8-13V9" fill="none" stroke="#83e2c8" stroke-dasharray="2 5" stroke-linecap="round" stroke-width="2"/>
+  <circle cx="36" cy="9" r="3.2" fill="#ffc96b"/>
+</svg>

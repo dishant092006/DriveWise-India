@@ -1,0 +1,782 @@
+{
+  "jeep-compass": {
+    "source": "https://variantwise.com/cars/jeep-compass/colors/brilliant-black-with-black-roof-sm.webp",
+    "model": "Jeep Compass",
+    "provider": "VariantWise",
+    "src": "/preview/photos/jeep-compass.jpg"
+  },
+  "jeep-meridian": {
+    "source": "https://variantwise.com/cars/jeep-meridian/colors/velvet-red-with-black-roof-sm.webp",
+    "model": "Jeep Meridian",
+    "provider": "VariantWise",
+    "src": "/preview/photos/jeep-meridian.jpg"
+  },
+  "jeep-grand-cherokee": {
+    "source": "https://variantwise.com/cars/jeep-grand-cherokee/colors/velvet-red-sm.webp",
+    "model": "Jeep Grand Cherokee",
+    "provider": "VariantWise",
+    "src": "/preview/photos/jeep-grand-cherokee.jpg"
+  },
+  "jeep-wrangler": {
+    "source": "https://variantwise.com/cars/jeep-wrangler/colors/black-sm.webp",
+    "model": "Jeep Wrangler",
+    "provider": "VariantWise",
+    "src": "/preview/photos/jeep-wrangler.jpg"
+  },
+  "citroen-c3x": {
+    "source": "https://variantwise.com/cars/citroen-c3x/colors/perla-nera-black-sm.webp",
+    "model": "Citroen C3X",
+    "provider": "VariantWise",
+    "src": "/preview/photos/citroen-c3x.jpg"
+  },
+  "citroen-ec3x": {
+    "source": "https://variantwise.com/cars/citroen-ec3x/colors/perla-nera-black-sm.webp",
+    "model": "Citroen eC3X",
+    "provider": "VariantWise",
+    "src": "/preview/photos/citroen-ec3x.jpg"
+  },
+  "renault-kiger": {
+    "source": "https://variantwise.com/cars/renault-kiger/colors/oasis-yellow-with-mystery-black-roof-sm.webp",
+    "model": "Renault Kiger",
+    "provider": "VariantWise",
+    "src": "/preview/photos/renault-kiger.jpg"
+  },
+  "mahindra-scorpio-classic": {
+    "source": "https://variantwise.com/cars/mahindra-scorpio-classic/colors/galaxy-grey-sm.webp",
+    "model": "Mahindra Scorpio Classic",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mahindra-scorpio-classic.jpg"
+  },
+  "hyundai-creta": {
+    "source": "https://variantwise.com/cars/hyundai-creta/colors/abyss-black-sm.webp",
+    "model": "Hyundai Creta",
+    "provider": "VariantWise",
+    "src": "/preview/photos/hyundai-creta.jpg"
+  },
+  "tata-sierra": {
+    "source": "https://variantwise.com/cars/tata-sierra/colors/andaman-adventure-sm.webp",
+    "model": "Tata Sierra",
+    "provider": "VariantWise",
+    "src": "/preview/photos/tata-sierra.jpg"
+  },
+  "tata-punch": {
+    "source": "https://variantwise.com/cars/tata-punch/colors/cyantific-sm.webp",
+    "model": "Tata Punch",
+    "provider": "VariantWise",
+    "src": "/preview/photos/tata-punch.jpg"
+  },
+  "honda-city": {
+    "source": "https://variantwise.com/cars/honda-city/colors/obsidian-blue-pearl-sm.webp",
+    "model": "Honda City",
+    "provider": "VariantWise",
+    "src": "/preview/photos/honda-city.jpg"
+  },
+  "tata-nexon": {
+    "source": "https://variantwise.com/cars/tata-nexon/colors/grassland-beige-sm.webp",
+    "model": "Tata Nexon",
+    "provider": "VariantWise",
+    "src": "/preview/photos/tata-nexon.jpg"
+  },
+  "byd-atto-3": {
+    "source": "https://variantwise.com/cars/byd-atto-3/colors/cosmos-black-sm.webp",
+    "model": "BYD ATTO 3",
+    "provider": "VariantWise",
+    "src": "/preview/photos/byd-atto-3.jpg"
+  },
+  "citroen-aircrossx": {
+    "source": "https://variantwise.com/cars/citroen-aircrossx/colors/garnet-red-sm.webp",
+    "model": "Citroen AircrossX",
+    "provider": "VariantWise",
+    "src": "/preview/photos/citroen-aircrossx.jpg"
+  },
+  "citroen-basaltx": {
+    "source": "https://variantwise.com/cars/citroen-basaltx/colors/garnet-red-sm.webp",
+    "model": "Citroen BasaltX",
+    "provider": "VariantWise",
+    "src": "/preview/photos/citroen-basaltx.jpg"
+  },
+  "citroen-c5-aircross": {
+    "source": "https://variantwise.com/cars/citroen-c5-aircross/colors/eclipse-blue-sm.webp",
+    "model": "Citroen C5 Aircross",
+    "provider": "VariantWise",
+    "src": "/preview/photos/citroen-c5-aircross.jpg"
+  },
+  "nissan-magnite": {
+    "source": "https://variantwise.com/cars/nissan-magnite/colors/onyx-black-sm.webp",
+    "model": "Nissan Magnite",
+    "provider": "VariantWise",
+    "src": "/preview/photos/nissan-magnite.jpg"
+  },
+  "nissan-gravite": {
+    "source": "https://variantwise.com/cars/nissan-gravite/colors/onyx-black-sm.webp",
+    "model": "Nissan Gravite",
+    "provider": "VariantWise",
+    "src": "/preview/photos/nissan-gravite.jpg"
+  },
+  "volkswagen-virtus": {
+    "source": "https://variantwise.com/cars/volkswagen-virtus/colors/deep-black-pearl-sm.webp",
+    "model": "Volkswagen Virtus",
+    "provider": "VariantWise",
+    "src": "/preview/photos/volkswagen-virtus.jpg"
+  },
+  "skoda-slavia": {
+    "source": "https://variantwise.com/cars/skoda-slavia/colors/lava-blue-sm.webp",
+    "model": "Skoda Slavia",
+    "provider": "VariantWise",
+    "src": "/preview/photos/skoda-slavia.jpg"
+  },
+  "maruti-eeco": {
+    "source": "https://variantwise.com/cars/maruti-eeco/colors/metallic-brisk-blue-sm.webp",
+    "model": "Maruti Suzuki Eeco",
+    "provider": "VariantWise",
+    "src": "/preview/photos/maruti-eeco.jpg"
+  },
+  "tesla-model-y": {
+    "source": "https://variantwise.com/cars/tesla-model-y/colors/ultra-red-sm.webp",
+    "model": "Tesla Model Y",
+    "provider": "VariantWise",
+    "src": "/preview/photos/tesla-model-y.jpg"
+  },
+  "renault-kwid": {
+    "source": "https://variantwise.com/cars/renault-kwid/colors/zanskar-blue-with-mystery-black-roof-sm.webp",
+    "model": "Renault Kwid",
+    "provider": "VariantWise",
+    "src": "/preview/photos/renault-kwid.jpg"
+  },
+  "renault-triber": {
+    "source": "https://variantwise.com/cars/renault-triber/colors/amber-terracotta-with-mystery-black-roof-sm.webp",
+    "model": "Renault Triber",
+    "provider": "VariantWise",
+    "src": "/preview/photos/renault-triber.jpg"
+  },
+  "renault-duster": {
+    "source": "https://variantwise.com/cars/renault-duster/colors/stealth-black-sm.webp",
+    "model": "Renault Duster",
+    "provider": "VariantWise",
+    "src": "/preview/photos/renault-duster.jpg"
+  },
+  "volkswagen-taigun": {
+    "source": "https://variantwise.com/cars/volkswagen-taigun/colors/wild-cherry-red-metallic-sm.webp",
+    "model": "Volkswagen Taigun",
+    "provider": "VariantWise",
+    "src": "/preview/photos/volkswagen-taigun.jpg"
+  },
+  "volkswagen-tiguan-r-line": {
+    "source": "https://variantwise.com/cars/volkswagen-tiguan-r-line/colors/nightshade-blue-metallic-sm.webp",
+    "model": "Volkswagen Tiguan R-Line",
+    "provider": "VariantWise",
+    "src": "/preview/photos/volkswagen-tiguan-r-line.jpg"
+  },
+  "toyota-urban-cruiser-taisor": {
+    "source": "https://variantwise.com/cars/toyota-urban-cruiser-taisor/colors/bluish-black-sm.webp",
+    "model": "Toyota Urban Cruiser Taisor",
+    "provider": "VariantWise",
+    "src": "/preview/photos/toyota-urban-cruiser-taisor.jpg"
+  },
+  "kia-carens": {
+    "source": "https://variantwise.com/cars/kia-carens/colors/imperial-blue-sm.webp",
+    "model": "Kia Carens",
+    "provider": "VariantWise",
+    "src": "/preview/photos/kia-carens.jpg"
+  },
+  "hyundai-venue-n-line": {
+    "source": "https://variantwise.com/cars/hyundai-venue-n-line/colors/dragon-red-sm.webp",
+    "model": "Hyundai Venue N Line",
+    "provider": "VariantWise",
+    "src": "/preview/photos/hyundai-venue-n-line.jpg"
+  },
+  "tata-nexon-ev": {
+    "source": "https://variantwise.com/cars/tata-nexon-ev/colors/daytona-grey-sm.webp",
+    "model": "Tata Nexon EV",
+    "provider": "VariantWise",
+    "src": "/preview/photos/tata-nexon-ev.jpg"
+  },
+  "maruti-ertiga": {
+    "source": "https://variantwise.com/cars/maruti-ertiga/colors/auburn-red-sm.webp",
+    "model": "Maruti Suzuki Ertiga",
+    "provider": "VariantWise",
+    "src": "/preview/photos/maruti-ertiga.jpg"
+  },
+  "byd-emax-7": {
+    "source": "https://variantwise.com/cars/byd-emax-7/colors/cosmos-black-sm.webp",
+    "model": "BYD eMAX 7",
+    "provider": "VariantWise",
+    "src": "/preview/photos/byd-emax-7.jpg"
+  },
+  "nissan-tekton": {
+    "source": "https://variantwise.com/cars/nissan-tekton/colors/flare-garnet-red-black-roof-sm.webp",
+    "model": "Nissan Tekton",
+    "provider": "VariantWise",
+    "src": "/preview/photos/nissan-tekton.jpg"
+  },
+  "volkswagen-tayron": {
+    "source": "https://variantwise.com/cars/volkswagen-tayron/colors/nightshade-blue-metallic-sm.webp",
+    "model": "Volkswagen Tayron",
+    "provider": "VariantWise",
+    "src": "/preview/photos/volkswagen-tayron.jpg"
+  },
+  "skoda-kylaq": {
+    "source": "https://variantwise.com/cars/skoda-kylaq/colors/lava-blue-sm.webp",
+    "model": "Skoda Kylaq",
+    "provider": "VariantWise",
+    "src": "/preview/photos/skoda-kylaq.jpg"
+  },
+  "skoda-kushaq": {
+    "source": "https://variantwise.com/cars/skoda-kushaq/colors/shimla-green-sm.webp",
+    "model": "Skoda Kushaq",
+    "provider": "VariantWise",
+    "src": "/preview/photos/skoda-kushaq.jpg"
+  },
+  "skoda-kodiaq": {
+    "source": "https://variantwise.com/cars/skoda-kodiaq/colors/bronx-gold-sm.webp",
+    "model": "Skoda Kodiaq",
+    "provider": "VariantWise",
+    "src": "/preview/photos/skoda-kodiaq.jpg"
+  },
+  "mg-hector": {
+    "source": "https://variantwise.com/cars/mg-hector/colors/glaze-red-sm.webp",
+    "model": "MG Hector",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mg-hector.jpg"
+  },
+  "mg-hector-plus": {
+    "source": "https://variantwise.com/cars/mg-hector-plus/colors/starry-black-sm.webp",
+    "model": "MG Hector Plus",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mg-hector-plus.jpg"
+  },
+  "mg-astor": {
+    "source": "https://variantwise.com/cars/mg-astor/colors/glaze-red-sm.webp",
+    "model": "MG Astor",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mg-astor.jpg"
+  },
+  "mg-zs-ev": {
+    "source": "https://variantwise.com/cars/mg-zs-ev/colors/glaze-red-sm.webp",
+    "model": "MG ZS EV",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mg-zs-ev.jpg"
+  },
+  "mg-comet-ev": {
+    "source": "https://variantwise.com/cars/mg-comet-ev/colors/apple-green-plus-black-sm.webp",
+    "model": "MG Comet EV",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mg-comet-ev.jpg"
+  },
+  "mg-windsor-ev": {
+    "source": "https://variantwise.com/cars/mg-windsor-ev/colors/celadon-blue-sm.webp",
+    "model": "MG Windsor EV",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mg-windsor-ev.jpg"
+  },
+  "mg-majestor": {
+    "source": "https://variantwise.com/cars/mg-majestor/colors/black-metal-sm.webp",
+    "model": "MG Majestor",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mg-majestor.jpg"
+  },
+  "mg-cyberster": {
+    "source": "https://variantwise.com/cars/mg-cyberster/colors/nuclear-yellow-sm.webp",
+    "model": "MG Cyberster",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mg-cyberster.jpg"
+  },
+  "mg-m9": {
+    "source": "https://variantwise.com/cars/mg-m9/colors/metal-black-sm.webp",
+    "model": "MG M9",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mg-m9.jpg"
+  },
+  "honda-amaze-2g": {
+    "source": "https://variantwise.com/cars/honda-amaze-2g/colors/radiant-red-metallic-sm.webp",
+    "model": "Honda Amaze - 2nd Gen",
+    "provider": "VariantWise",
+    "src": "/preview/photos/honda-amaze-2g.jpg"
+  },
+  "honda-amaze": {
+    "source": "https://variantwise.com/cars/honda-amaze/colors/crystal-black-pearl-sm.webp",
+    "model": "Honda Amaze",
+    "provider": "VariantWise",
+    "src": "/preview/photos/honda-amaze.jpg"
+  },
+  "honda-elevate": {
+    "source": "https://variantwise.com/cars/honda-elevate/colors/nordic-forest-pearl-with-crystal-black-pearl-roof-sm.webp",
+    "model": "Honda Elevate",
+    "provider": "VariantWise",
+    "src": "/preview/photos/honda-elevate.jpg"
+  },
+  "toyota-glanza": {
+    "source": "https://variantwise.com/cars/toyota-glanza/colors/digital-teal-green-2026-sm.webp",
+    "model": "Toyota Glanza",
+    "provider": "VariantWise",
+    "src": "/preview/photos/toyota-glanza.jpg"
+  },
+  "toyota-rumion": {
+    "source": "https://variantwise.com/cars/toyota-rumion/colors/spunky-blue-sm.webp",
+    "model": "Toyota Rumion",
+    "provider": "VariantWise",
+    "src": "/preview/photos/toyota-rumion.jpg"
+  },
+  "toyota-urban-cruiser-hyryder": {
+    "source": "https://variantwise.com/cars/toyota-urban-cruiser-hyryder/colors/speedy-blue-x-midnight-black-sm.webp",
+    "model": "Toyota Urban Cruiser Hyryder",
+    "provider": "VariantWise",
+    "src": "/preview/photos/toyota-urban-cruiser-hyryder.jpg"
+  },
+  "toyota-urban-cruiser-ebella": {
+    "source": "https://variantwise.com/cars/toyota-urban-cruiser-ebella/colors/sportin-red-dual-tone-sm.webp",
+    "model": "Toyota Urban Cruiser eBella",
+    "provider": "VariantWise",
+    "src": "/preview/photos/toyota-urban-cruiser-ebella.jpg"
+  },
+  "toyota-innova-crysta": {
+    "source": "https://variantwise.com/cars/toyota-innova-crysta/colors/attitude-black-mica-sm.webp",
+    "model": "Toyota Innova Crysta",
+    "provider": "VariantWise",
+    "src": "/preview/photos/toyota-innova-crysta.jpg"
+  },
+  "toyota-innova-hycross": {
+    "source": "https://variantwise.com/cars/toyota-innova-hycross/colors/blackish-ageha-glass-flake-2026-sm.webp",
+    "model": "Toyota Innova Hycross",
+    "provider": "VariantWise",
+    "src": "/preview/photos/toyota-innova-hycross.jpg"
+  },
+  "toyota-camry": {
+    "source": "https://variantwise.com/cars/toyota-camry/colors/emotional-red-sm.webp",
+    "model": "Toyota Camry",
+    "provider": "VariantWise",
+    "src": "/preview/photos/toyota-camry.jpg"
+  },
+  "toyota-fortuner": {
+    "source": "https://variantwise.com/cars/toyota-fortuner/colors/attitude-black-sm.webp",
+    "model": "Toyota Fortuner",
+    "provider": "VariantWise",
+    "src": "/preview/photos/toyota-fortuner.jpg"
+  },
+  "toyota-hilux": {
+    "source": "https://variantwise.com/cars/toyota-hilux/colors/emotional-red-sm.webp",
+    "model": "Toyota Hilux",
+    "provider": "VariantWise",
+    "src": "/preview/photos/toyota-hilux.jpg"
+  },
+  "toyota-vellfire": {
+    "source": "https://variantwise.com/cars/toyota-vellfire/colors/black-sm.webp",
+    "model": "Toyota Vellfire",
+    "provider": "VariantWise",
+    "src": "/preview/photos/toyota-vellfire.jpg"
+  },
+  "toyota-land-cruiser-300": {
+    "source": "https://variantwise.com/cars/toyota-land-cruiser-300/colors/attitude-black-sm.webp",
+    "model": "Toyota Land Cruiser 300",
+    "provider": "VariantWise",
+    "src": "/preview/photos/toyota-land-cruiser-300.jpg"
+  },
+  "kia-sonet": {
+    "source": "https://variantwise.com/cars/kia-sonet/colors/imperial-blue-sm.webp",
+    "model": "Kia Sonet",
+    "provider": "VariantWise",
+    "src": "/preview/photos/kia-sonet.jpg"
+  },
+  "kia-syros": {
+    "source": "https://variantwise.com/cars/kia-syros/colors/frost-blue-sm.webp",
+    "model": "Kia Syros",
+    "provider": "VariantWise",
+    "src": "/preview/photos/kia-syros.jpg"
+  },
+  "kia-syros-ev": {
+    "source": "https://variantwise.com/cars/kia-syros-ev/colors/aurora-black-pearl-sm.webp",
+    "model": "Kia Syros EV",
+    "provider": "VariantWise",
+    "src": "/preview/photos/kia-syros-ev.jpg"
+  },
+  "kia-seltos": {
+    "source": "https://variantwise.com/cars/kia-seltos/colors/frost-blue-sm.webp",
+    "model": "Kia Seltos",
+    "provider": "VariantWise",
+    "src": "/preview/photos/kia-seltos.jpg"
+  },
+  "kia-carens-clavis": {
+    "source": "https://variantwise.com/cars/kia-carens-clavis/colors/aurora-black-pearl-sm.webp",
+    "model": "Kia Carens Clavis",
+    "provider": "VariantWise",
+    "src": "/preview/photos/kia-carens-clavis.jpg"
+  },
+  "kia-carens-clavis-ev": {
+    "source": "https://variantwise.com/cars/kia-carens-clavis-ev/colors/aurora-black-pearl-sm.webp",
+    "model": "Kia Carens Clavis EV",
+    "provider": "VariantWise",
+    "src": "/preview/photos/kia-carens-clavis-ev.jpg"
+  },
+  "kia-carnival": {
+    "source": "https://variantwise.com/cars/kia-carnival/colors/fusion-black-sm.webp",
+    "model": "Kia Carnival",
+    "provider": "VariantWise",
+    "src": "/preview/photos/kia-carnival.jpg"
+  },
+  "kia-ev6": {
+    "source": "https://variantwise.com/cars/kia-ev6/colors/aurora-black-pearl-sm.webp",
+    "model": "Kia EV6",
+    "provider": "VariantWise",
+    "src": "/preview/photos/kia-ev6.jpg"
+  },
+  "kia-ev9": {
+    "source": "https://variantwise.com/cars/kia-ev9/colors/ocean-blue-sm.webp",
+    "model": "Kia EV9",
+    "provider": "VariantWise",
+    "src": "/preview/photos/kia-ev9.jpg"
+  },
+  "kia-sorento": {
+    "source": "https://variantwise.com/cars/kia-sorento/colors/imperial-blue-sm.webp",
+    "model": "Kia Sorento",
+    "provider": "VariantWise",
+    "src": "/preview/photos/kia-sorento.jpg"
+  },
+  "mahindra-thar": {
+    "source": "https://variantwise.com/cars/mahindra-thar/colors/artemis-silver-sm.webp",
+    "model": "Mahindra Thar OG",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mahindra-thar.jpg"
+  },
+  "mahindra-thar-roxx": {
+    "source": "https://variantwise.com/cars/mahindra-thar-roxx/colors/deep-forest-sm.webp",
+    "model": "Mahindra Thar Roxx",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mahindra-thar-roxx.jpg"
+  },
+  "mahindra-scorpio-n": {
+    "source": "https://variantwise.com/cars/mahindra-scorpio-n/colors/midnight-black-sm.webp",
+    "model": "Mahindra Scorpio-N",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mahindra-scorpio-n.jpg"
+  },
+  "mahindra-bolero": {
+    "source": "https://variantwise.com/cars/mahindra-bolero/colors/stealth-black-sm.webp",
+    "model": "Mahindra Bolero",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mahindra-bolero.jpg"
+  },
+  "mahindra-bolero-neo": {
+    "source": "https://variantwise.com/cars/mahindra-bolero-neo/colors/jeans-blue-sm.webp",
+    "model": "Mahindra Bolero Neo",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mahindra-bolero-neo.jpg"
+  },
+  "mahindra-bolero-neo-plus": {
+    "source": "https://variantwise.com/cars/mahindra-bolero-neo-plus/colors/napoli-black-sm.webp",
+    "model": "Mahindra Bolero Neo Plus",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mahindra-bolero-neo-plus.jpg"
+  },
+  "mahindra-xuv-3xo": {
+    "source": "https://variantwise.com/cars/mahindra-xuv-3xo/colors/dune-beige-sm.webp",
+    "model": "Mahindra XUV 3XO",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mahindra-xuv-3xo.jpg"
+  },
+  "mahindra-xuv-3xo-ev": {
+    "source": "https://variantwise.com/cars/mahindra-xuv-3xo-ev/colors/tango-red-sm.webp",
+    "model": "Mahindra XUV 3XO EV",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mahindra-xuv-3xo-ev.jpg"
+  },
+  "mahindra-xuv-7xo": {
+    "source": "https://variantwise.com/cars/mahindra-xuv-7xo/colors/galaxy-grey-dual-tone-sm.webp",
+    "model": "Mahindra XUV 7XO",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mahindra-xuv-7xo.jpg"
+  },
+  "mahindra-be-6": {
+    "source": "https://variantwise.com/cars/mahindra-be-6/colors/stealth-black-sm.webp",
+    "model": "Mahindra BE 6",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mahindra-be-6.jpg"
+  },
+  "mahindra-xev-9e": {
+    "source": "https://variantwise.com/cars/mahindra-xev-9e/colors/tango-red-sm.webp",
+    "model": "Mahindra XEV 9e",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mahindra-xev-9e.jpg"
+  },
+  "mahindra-xev-9s": {
+    "source": "https://variantwise.com/cars/mahindra-xev-9s/colors/ruby-velvet-sm.webp",
+    "model": "Mahindra XEV 9S",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mahindra-xev-9s.jpg"
+  },
+  "hyundai-grand-i10-nios": {
+    "source": "https://variantwise.com/cars/hyundai-grand-i10-nios/colors/titan-grey-matte-sm.webp",
+    "model": "Hyundai Grand i10 Nios",
+    "provider": "VariantWise",
+    "src": "/preview/photos/hyundai-grand-i10-nios.jpg"
+  },
+  "hyundai-i20": {
+    "source": "https://variantwise.com/cars/hyundai-i20/colors/titan-grey-sm.webp",
+    "model": "Hyundai i20",
+    "provider": "VariantWise",
+    "src": "/preview/photos/hyundai-i20.jpg"
+  },
+  "hyundai-i20-n-line": {
+    "source": "https://variantwise.com/cars/hyundai-i20-n-line/colors/blue-black-dual-tone-sm.webp",
+    "model": "Hyundai i20 N Line",
+    "provider": "VariantWise",
+    "src": "/preview/photos/hyundai-i20-n-line.jpg"
+  },
+  "hyundai-aura": {
+    "source": "https://variantwise.com/cars/hyundai-aura/colors/starry-night-sm.webp",
+    "model": "Hyundai Aura",
+    "provider": "VariantWise",
+    "src": "/preview/photos/hyundai-aura.jpg"
+  },
+  "hyundai-exter": {
+    "source": "https://variantwise.com/cars/hyundai-exter/colors/golden-bronze-sm.webp",
+    "model": "Hyundai Exter",
+    "provider": "VariantWise",
+    "src": "/preview/photos/hyundai-exter.jpg"
+  },
+  "hyundai-venue": {
+    "source": "https://variantwise.com/cars/hyundai-venue/colors/black-knight-sm.webp",
+    "model": "Hyundai Venue",
+    "provider": "VariantWise",
+    "src": "/preview/photos/hyundai-venue.jpg"
+  },
+  "hyundai-verna": {
+    "source": "https://variantwise.com/cars/hyundai-verna/colors/starry-night-sm.webp",
+    "model": "Hyundai Verna",
+    "provider": "VariantWise",
+    "src": "/preview/photos/hyundai-verna.jpg"
+  },
+  "hyundai-creta-n-line": {
+    "source": "https://variantwise.com/cars/hyundai-creta-n-line/colors/abyss-black-sm.webp",
+    "model": "Hyundai Creta N Line",
+    "provider": "VariantWise",
+    "src": "/preview/photos/hyundai-creta-n-line.jpg"
+  },
+  "hyundai-creta-electric": {
+    "source": "https://variantwise.com/cars/hyundai-creta-electric/colors/abyss-black-sm.webp",
+    "model": "Hyundai Creta Electric",
+    "provider": "VariantWise",
+    "src": "/preview/photos/hyundai-creta-electric.jpg"
+  },
+  "hyundai-alcazar": {
+    "source": "https://variantwise.com/cars/hyundai-alcazar/colors/abyss-black-matte-sm.webp",
+    "model": "Hyundai Alcazar",
+    "provider": "VariantWise",
+    "src": "/preview/photos/hyundai-alcazar.jpg"
+  },
+  "hyundai-ioniq-5": {
+    "source": "https://variantwise.com/cars/hyundai-ioniq-5/colors/titan-grey-sm.webp",
+    "model": "Hyundai IONIQ 5",
+    "provider": "VariantWise",
+    "src": "/preview/photos/hyundai-ioniq-5.jpg"
+  },
+  "tata-sierra-ev": {
+    "source": "https://variantwise.com/cars/tata-sierra-ev/colors/andaman-adventure-sm.webp",
+    "model": "Tata Sierra EV",
+    "provider": "VariantWise",
+    "src": "/preview/photos/tata-sierra-ev.jpg"
+  },
+  "tata-tiago": {
+    "source": "https://variantwise.com/cars/tata-tiago/colors/vibrance-varanasi-sm.webp",
+    "model": "Tata Tiago",
+    "provider": "VariantWise",
+    "src": "/preview/photos/tata-tiago.jpg"
+  },
+  "tata-tiago-ev": {
+    "source": "https://variantwise.com/cars/tata-tiago-ev/colors/pangong-pulse-sm.webp",
+    "model": "Tata Tiago EV",
+    "provider": "VariantWise",
+    "src": "/preview/photos/tata-tiago-ev.jpg"
+  },
+  "tata-tigor-ev": {
+    "source": "https://variantwise.com/cars/tata-tigor-ev/colors/magnetic-red-sm.webp",
+    "model": "Tata Tigor EV",
+    "provider": "VariantWise",
+    "src": "/preview/photos/tata-tigor-ev.jpg"
+  },
+  "tata-aeris": {
+    "source": "https://variantwise.com/cars/tata-aeris/colors/dandeli-drizzle-sm.webp",
+    "model": "Tata Aeris",
+    "provider": "VariantWise",
+    "src": "/preview/photos/tata-aeris.jpg"
+  },
+  "tata-altroz": {
+    "source": "https://variantwise.com/cars/tata-altroz/colors/dune-glow-sm.webp",
+    "model": "Tata Altroz",
+    "provider": "VariantWise",
+    "src": "/preview/photos/tata-altroz.jpg"
+  },
+  "tata-punch-ev": {
+    "source": "https://variantwise.com/cars/tata-punch-ev/colors/caramel-sm.webp",
+    "model": "Tata Punch EV",
+    "provider": "VariantWise",
+    "src": "/preview/photos/tata-punch-ev.jpg"
+  },
+  "tata-curvv": {
+    "source": "https://variantwise.com/cars/tata-curvv/colors/flame-red-sm.webp",
+    "model": "Tata Curvv",
+    "provider": "VariantWise",
+    "src": "/preview/photos/tata-curvv.jpg"
+  },
+  "tata-curvv-ev": {
+    "source": "https://variantwise.com/cars/tata-curvv-ev/colors/virtual-sunrise-sm.webp",
+    "model": "Tata Curvv EV",
+    "provider": "VariantWise",
+    "src": "/preview/photos/tata-curvv-ev.jpg"
+  },
+  "tata-harrier": {
+    "source": "https://variantwise.com/cars/tata-harrier/colors/nitro-crimson-sm.webp",
+    "model": "Tata Harrier",
+    "provider": "VariantWise",
+    "src": "/preview/photos/tata-harrier.jpg"
+  },
+  "tata-harrier-ev": {
+    "source": "https://variantwise.com/cars/tata-harrier-ev/colors/nainital-nocturn-sm.webp",
+    "model": "Tata Harrier EV",
+    "provider": "VariantWise",
+    "src": "/preview/photos/tata-harrier-ev.jpg"
+  },
+  "tata-safari": {
+    "source": "https://variantwise.com/cars/tata-safari/colors/carbon-black-sm.webp",
+    "model": "Tata Safari",
+    "provider": "VariantWise",
+    "src": "/preview/photos/tata-safari.jpg"
+  },
+  "maruti-alto-k10": {
+    "source": "https://variantwise.com/cars/maruti-alto-k10/colors/metallic-speedy-blue-sm.webp",
+    "model": "Maruti Suzuki Alto K10",
+    "provider": "VariantWise",
+    "src": "/preview/photos/maruti-alto-k10.jpg"
+  },
+  "maruti-baleno": {
+    "source": "https://variantwise.com/cars/maruti-baleno/colors/nexa-blue-sm.webp",
+    "model": "Maruti Suzuki Baleno",
+    "provider": "VariantWise",
+    "src": "/preview/photos/maruti-baleno.jpg"
+  },
+  "maruti-brezza": {
+    "source": "https://variantwise.com/cars/maruti-brezza/colors/sizzling-red-with-bluish-black-4-roof-sm.webp",
+    "model": "Maruti Suzuki Brezza",
+    "provider": "VariantWise",
+    "src": "/preview/photos/maruti-brezza.jpg"
+  },
+  "maruti-celerio": {
+    "source": "https://variantwise.com/cars/maruti-celerio/colors/pearl-caffeine-brown-sm.webp",
+    "model": "Maruti Suzuki Celerio",
+    "provider": "VariantWise",
+    "src": "/preview/photos/maruti-celerio.jpg"
+  },
+  "maruti-dzire": {
+    "source": "https://variantwise.com/cars/maruti-dzire/colors/gallant-red-sm.webp",
+    "model": "Maruti Suzuki Dzire",
+    "provider": "VariantWise",
+    "src": "/preview/photos/maruti-dzire.jpg"
+  },
+  "maruti-e-vitara": {
+    "source": "https://variantwise.com/cars/maruti-e-vitara/colors/celestial-blue-sm.webp",
+    "model": "Maruti Suzuki e Vitara",
+    "provider": "VariantWise",
+    "src": "/preview/photos/maruti-e-vitara.jpg"
+  },
+  "maruti-fronx": {
+    "source": "https://variantwise.com/cars/maruti-fronx/colors/earthen-brown-sm.webp",
+    "model": "Maruti Suzuki Fronx",
+    "provider": "VariantWise",
+    "src": "/preview/photos/maruti-fronx.jpg"
+  },
+  "maruti-grand-vitara": {
+    "source": "https://variantwise.com/cars/maruti-grand-vitara/colors/nexa-blue-sm.webp",
+    "model": "Maruti Suzuki Grand Vitara",
+    "provider": "VariantWise",
+    "src": "/preview/photos/maruti-grand-vitara.jpg"
+  },
+  "maruti-invicto": {
+    "source": "https://variantwise.com/cars/maruti-invicto/colors/magnificent-black-sm.webp",
+    "model": "Maruti Suzuki Invicto",
+    "provider": "VariantWise",
+    "src": "/preview/photos/maruti-invicto.jpg"
+  },
+  "maruti-jimny": {
+    "source": "https://variantwise.com/cars/maruti-jimny/colors/kinetic-yellow-with-bluish-black-roof-sm.webp",
+    "model": "Maruti Suzuki Jimny",
+    "provider": "VariantWise",
+    "src": "/preview/photos/maruti-jimny.jpg"
+  },
+  "maruti-s-presso": {
+    "source": "https://variantwise.com/cars/maruti-s-presso/colors/solid-fire-red-sm.webp",
+    "model": "Maruti Suzuki S-Presso",
+    "provider": "VariantWise",
+    "src": "/preview/photos/maruti-s-presso.jpg"
+  },
+  "maruti-swift": {
+    "source": "https://variantwise.com/cars/maruti-swift/colors/sizzling-red-with-midnight-black-sm.webp",
+    "model": "Maruti Suzuki Swift",
+    "provider": "VariantWise",
+    "src": "/preview/photos/maruti-swift.jpg"
+  },
+  "maruti-victoris": {
+    "source": "https://variantwise.com/cars/maruti-victoris/colors/eternal-blue-with-bluish-black-roof-sm.webp",
+    "model": "Maruti Suzuki Victoris",
+    "provider": "VariantWise",
+    "src": "/preview/photos/maruti-victoris.jpg"
+  },
+  "maruti-wagon-r": {
+    "source": "https://variantwise.com/cars/maruti-wagon-r/colors/pearl-metallic-poolside-blue-sm.webp",
+    "model": "Maruti Suzuki Wagon R",
+    "provider": "VariantWise",
+    "src": "/preview/photos/maruti-wagon-r.jpg"
+  },
+  "maruti-xl6": {
+    "source": "https://variantwise.com/cars/maruti-xl6/colors/opulent-red-with-midnight-black-roof-sm.webp",
+    "model": "Maruti Suzuki XL6",
+    "provider": "VariantWise",
+    "src": "/preview/photos/maruti-xl6.jpg"
+  },
+  "vinfast-vf6": {
+    "source": "https://variantwise.com/cars/vinfast-vf6/colors/solar-ruby-sm.webp",
+    "model": "VinFast VF 6",
+    "provider": "VariantWise",
+    "src": "/preview/photos/vinfast-vf6.jpg"
+  },
+  "vinfast-vf7": {
+    "source": "https://variantwise.com/cars/vinfast-vf7/colors/ivy-green-sm.webp",
+    "model": "VinFast VF 7",
+    "provider": "VariantWise",
+    "src": "/preview/photos/vinfast-vf7.jpg"
+  },
+  "vinfast-vf-mpv-7": {
+    "source": "https://variantwise.com/cars/vinfast-vf-mpv-7/colors/moonlit-ocean-sm.webp",
+    "model": "VinFast VF MPV 7",
+    "provider": "VariantWise",
+    "src": "/preview/photos/vinfast-vf-mpv-7.jpg"
+  },
+  "byd-seal": {
+    "source": "https://variantwise.com/cars/byd-seal/colors/atlantis-gray-sm.webp",
+    "model": "BYD SEAL",
+    "provider": "VariantWise",
+    "src": "/preview/photos/byd-seal.jpg"
+  },
+  "byd-sealion-7": {
+    "source": "https://variantwise.com/cars/byd-sealion-7/colors/atlantis-gray-sm.webp",
+    "model": "BYD SEALION 7",
+    "provider": "VariantWise",
+    "src": "/preview/photos/byd-sealion-7.jpg"
+  },
+  "tesla-model-y-l": {
+    "source": "https://variantwise.com/cars/tesla-model-y-l/colors/ultra-red-sm.webp",
+    "model": "Tesla Model Y L",
+    "provider": "VariantWise",
+    "src": "/preview/photos/tesla-model-y-l.jpg"
+  },
+  "mg-hector-tomahawk-ev": {
+    "source": "https://variantwise.com/cars/mg-hector/colors/glaze-red-sm.webp",
+    "model": "MG Hector ? model-family reference",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mg-hector.jpg"
+  },
+  "mg-hector-tomahawk-phev": {
+    "source": "https://variantwise.com/cars/mg-hector/colors/glaze-red-sm.webp",
+    "model": "MG Hector ? model-family reference",
+    "provider": "VariantWise",
+    "src": "/preview/photos/mg-hector.jpg"
+  }
+}

@@ -1,0 +1,12 @@
+.venv/
+.dist/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+database/*.db
+database/*.db-*
+*.sqlite
+*.sqlite3
+.env
+.env.*
+docs/
